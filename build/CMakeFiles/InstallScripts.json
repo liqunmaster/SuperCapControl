@@ -1,0 +1,11 @@
+{
+	"InstallScripts" : 
+	[
+		"C:/Users/LiQun/Desktop/SuperCapControl/build/cmake_install.cmake",
+		"C:/Users/LiQun/Desktop/SuperCapControl/build/boards/cmake_install.cmake",
+		"C:/Users/LiQun/Desktop/SuperCapControl/build/Driver/cmake_install.cmake",
+		"C:/Users/LiQun/Desktop/SuperCapControl/build/Math/cmake_install.cmake",
+		"C:/Users/LiQun/Desktop/SuperCapControl/build/Application/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

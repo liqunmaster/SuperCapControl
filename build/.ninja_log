@@ -1,0 +1,18 @@
+# ninja log v7
+17	105	8180136641419578	CMakeFiles/SuperCapControl.dir/boards/stm32g4xx/startup_stm32g474cbtx.s.obj	7d57dd147726062c
+27	107	8180136641523208	CMakeFiles/SuperCapControl.dir/Driver/dvc_adc.cpp.obj	80b387e71ee83019
+32	108	8180136641571318	CMakeFiles/SuperCapControl.dir/Driver/dvc_can.cpp.obj	5b10d415a5945ada
+11	109	8180136641357335	CMakeFiles/SuperCapControl.dir/boards/boards.cpp.obj	ca81bd512bd2916
+39	123	8180136641634581	CMakeFiles/SuperCapControl.dir/Driver/dvc_gpio.cpp.obj	17e26684006ec7c5
+45	123	8180136641704573	CMakeFiles/SuperCapControl.dir/Driver/dvc_pwm.cpp.obj	32d71bcf5773e974
+52	125	8180136641767405	CMakeFiles/SuperCapControl.dir/Driver/dvc_uart.cpp.obj	9d31ad8c3ba2d810
+23	126	8180136641474252	CMakeFiles/SuperCapControl.dir/boards/stm32g4xx/system_stm32g4xx.c.obj	e250a157bac3b533
+72	146	8180136641972583	CMakeFiles/SuperCapControl.dir/Application/communication.cpp.obj	b3f3057313f922b7
+80	147	8180136642046443	CMakeFiles/SuperCapControl.dir/Application/current.cpp.obj	954f220d3b3110fd
+89	155	8180136642140640	CMakeFiles/SuperCapControl.dir/Application/power.cpp.obj	f84acd7f1f85b277
+57	156	8180136641811892	CMakeFiles/SuperCapControl.dir/Math/algo_pid.cpp.obj	f4e53f11aa6c3a84
+97	157	8180136642220731	CMakeFiles/SuperCapControl.dir/Application/voltage.cpp.obj	dc26872aa7550735
+64	158	8180136641884816	CMakeFiles/SuperCapControl.dir/Application/main.cpp.obj	332e84927389880b
+4	38	8180137881979672	CMakeFiles/SuperCapControl.dir/boards/stm32g4xx/startup_stm32g474cbtx.s.obj	7d57dd147726062c
+4	34	8180138678089270	CMakeFiles/SuperCapControl.dir/boards/stm32g4xx/startup_stm32g474cbtx.s.obj	7d57dd147726062c
+35	117	8180138678403091	SuperCapControl.elf	47adfd922cd3d88e

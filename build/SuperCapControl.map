@@ -1,0 +1,1269 @@
+Archive member included to satisfy reference by file (symbol)
+
+D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libgcc.a(unwind-arm.o)
+                              CMakeFiles/SuperCapControl.dir/Application/main.cpp.obj (__aeabi_unwind_cpp_pr0)
+D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libgcc.a(libunwind.o)
+                              D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libgcc.a(unwind-arm.o) (restore_core_regs)
+D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libgcc.a(pr-support.o)
+                              D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libgcc.a(unwind-arm.o) (__gnu_unwind_execute)
+D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libg.a(libc_a-abort.o)
+                              D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libgcc.a(unwind-arm.o) (abort)
+D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libg.a(libc_a-signal.o)
+                              D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libg.a(libc_a-abort.o) (raise)
+D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libg.a(libc_a-impure.o)
+                              D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libg.a(libc_a-signal.o) (_impure_ptr)
+D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libg.a(libc_a-signalr.o)
+                              D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libg.a(libc_a-signal.o) (_kill_r)
+D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libg.a(libc_a-init.o)
+                              CMakeFiles/SuperCapControl.dir/boards/stm32g4xx/startup_stm32g474cbtx.s.obj (__libc_init_array)
+D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libg.a(libc_a-memcpy.o)
+                              D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libgcc.a(unwind-arm.o) (memcpy)
+D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libg.a(libc_a-mallocr.o)
+                              D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libg.a(libc_a-signal.o) (_malloc_r)
+D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libg.a(libc_a-mlock.o)
+                              D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libg.a(libc_a-mallocr.o) (__malloc_lock)
+D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libg.a(libc_a-findfp.o)
+                              D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libg.a(libc_a-impure.o) (__sf)
+D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libg.a(libc_a-fwalk.o)
+                              D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libg.a(libc_a-findfp.o) (_fwalk_sglue)
+D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libg.a(libc_a-stdio.o)
+                              D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libg.a(libc_a-findfp.o) (__sread)
+D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libg.a(libc_a-memset.o)
+                              D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libg.a(libc_a-findfp.o) (memset)
+D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libg.a(libc_a-closer.o)
+                              D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libg.a(libc_a-stdio.o) (_close_r)
+D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libg.a(libc_a-reent.o)
+                              D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libg.a(libc_a-signalr.o) (errno)
+D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libg.a(libc_a-lseekr.o)
+                              D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libg.a(libc_a-stdio.o) (_lseek_r)
+D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libg.a(libc_a-readr.o)
+                              D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libg.a(libc_a-stdio.o) (_read_r)
+D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libg.a(libc_a-sbrkr.o)
+                              D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libg.a(libc_a-mallocr.o) (_sbrk_r)
+D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libg.a(libc_a-writer.o)
+                              D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libg.a(libc_a-stdio.o) (_write_r)
+D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libg.a(libc_a-lock.o)
+                              D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libg.a(libc_a-findfp.o) (__retarget_lock_init_recursive)
+D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libg.a(libc_a-sysconf.o)
+                              D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libg.a(libc_a-mallocr.o) (sysconf)
+D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libg.a(libc_a-freer.o)
+                              D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libg.a(libc_a-mallocr.o) (_free_r)
+D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libg.a(libc_a-fclose.o)
+                              D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libg.a(libc_a-findfp.o) (_fclose_r)
+D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libg.a(libc_a-fflush.o)
+                              D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libg.a(libc_a-fclose.o) (__sflush_r)
+D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libg.a(libc_a-errno.o)
+                              D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libg.a(libc_a-sysconf.o) (__errno)
+D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libnosys.a(close.o)
+                              D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libg.a(libc_a-closer.o) (_close)
+D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libnosys.a(getpid.o)
+                              D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libg.a(libc_a-signalr.o) (_getpid)
+D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libnosys.a(kill.o)
+                              D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libg.a(libc_a-signalr.o) (_kill)
+D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libnosys.a(lseek.o)
+                              D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libg.a(libc_a-lseekr.o) (_lseek)
+D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libnosys.a(read.o)
+                              D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libg.a(libc_a-readr.o) (_read)
+D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libnosys.a(sbrk.o)
+                              D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libg.a(libc_a-sbrkr.o) (_sbrk)
+D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libnosys.a(write.o)
+                              D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libg.a(libc_a-writer.o) (_write)
+D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libnosys.a(_exit.o)
+                              D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libg.a(libc_a-abort.o) (_exit)
+
+Discarded input sections
+
+ .text          0x00000000        0x0 CMakeFiles/SuperCapControl.dir/boards/boards.cpp.obj
+ .data          0x00000000        0x0 CMakeFiles/SuperCapControl.dir/boards/boards.cpp.obj
+ .bss           0x00000000        0x0 CMakeFiles/SuperCapControl.dir/boards/boards.cpp.obj
+ .ARM.extab.text._Z17ADC_Configurationv
+                0x00000000        0x0 CMakeFiles/SuperCapControl.dir/boards/boards.cpp.obj
+ .ARM.extab.text._Z17CAN_Configurationv
+                0x00000000        0x0 CMakeFiles/SuperCapControl.dir/boards/boards.cpp.obj
+ .ARM.extab.text._Z18GPIO_Configurationv
+                0x00000000        0x0 CMakeFiles/SuperCapControl.dir/boards/boards.cpp.obj
+ .ARM.extab.text._Z17RCC_Configurationv
+                0x00000000        0x0 CMakeFiles/SuperCapControl.dir/boards/boards.cpp.obj
+ .ARM.extab.text._Z17TIM_Configurationv
+                0x00000000        0x0 CMakeFiles/SuperCapControl.dir/boards/boards.cpp.obj
+ .ARM.extab.text._Z18UART_Configurationv
+                0x00000000        0x0 CMakeFiles/SuperCapControl.dir/boards/boards.cpp.obj
+ .ARM.extab.text._Z20System_Configurationv
+                0x00000000        0x0 CMakeFiles/SuperCapControl.dir/boards/boards.cpp.obj
+ .text          0x00000000       0x14 CMakeFiles/SuperCapControl.dir/boards/stm32g4xx/startup_stm32g474cbtx.s.obj
+ .data          0x00000000        0x0 CMakeFiles/SuperCapControl.dir/boards/stm32g4xx/startup_stm32g474cbtx.s.obj
+ .bss           0x00000000        0x0 CMakeFiles/SuperCapControl.dir/boards/stm32g4xx/startup_stm32g474cbtx.s.obj
+ .text          0x00000000        0x0 CMakeFiles/SuperCapControl.dir/boards/stm32g4xx/system_stm32g4xx.c.obj
+ .data          0x00000000        0x0 CMakeFiles/SuperCapControl.dir/boards/stm32g4xx/system_stm32g4xx.c.obj
+ .bss           0x00000000        0x0 CMakeFiles/SuperCapControl.dir/boards/stm32g4xx/system_stm32g4xx.c.obj
+ .rodata.AHBPrescTable
+                0x00000000       0x10 CMakeFiles/SuperCapControl.dir/boards/stm32g4xx/system_stm32g4xx.c.obj
+ .rodata.APBPrescTable
+                0x00000000        0x8 CMakeFiles/SuperCapControl.dir/boards/stm32g4xx/system_stm32g4xx.c.obj
+ .text.SystemCoreClockUpdate
+                0x00000000       0xd4 CMakeFiles/SuperCapControl.dir/boards/stm32g4xx/system_stm32g4xx.c.obj
+ .text          0x00000000        0x0 CMakeFiles/SuperCapControl.dir/Driver/dvc_adc.cpp.obj
+ .data          0x00000000        0x0 CMakeFiles/SuperCapControl.dir/Driver/dvc_adc.cpp.obj
+ .bss           0x00000000        0x0 CMakeFiles/SuperCapControl.dir/Driver/dvc_adc.cpp.obj
+ .debug_line    0x00000000        0x0 CMakeFiles/SuperCapControl.dir/Driver/dvc_adc.cpp.obj
+ .debug_str     0x00000000      0x101 CMakeFiles/SuperCapControl.dir/Driver/dvc_adc.cpp.obj
+ .comment       0x00000000       0x46 CMakeFiles/SuperCapControl.dir/Driver/dvc_adc.cpp.obj
+ .ARM.attributes
+                0x00000000       0x34 CMakeFiles/SuperCapControl.dir/Driver/dvc_adc.cpp.obj
+ .text          0x00000000        0x0 CMakeFiles/SuperCapControl.dir/Driver/dvc_can.cpp.obj
+ .data          0x00000000        0x0 CMakeFiles/SuperCapControl.dir/Driver/dvc_can.cpp.obj
+ .bss           0x00000000        0x0 CMakeFiles/SuperCapControl.dir/Driver/dvc_can.cpp.obj
+ .debug_line    0x00000000        0x0 CMakeFiles/SuperCapControl.dir/Driver/dvc_can.cpp.obj
+ .debug_str     0x00000000      0x101 CMakeFiles/SuperCapControl.dir/Driver/dvc_can.cpp.obj
+ .comment       0x00000000       0x46 CMakeFiles/SuperCapControl.dir/Driver/dvc_can.cpp.obj
+ .ARM.attributes
+                0x00000000       0x34 CMakeFiles/SuperCapControl.dir/Driver/dvc_can.cpp.obj
+ .text          0x00000000        0x0 CMakeFiles/SuperCapControl.dir/Driver/dvc_gpio.cpp.obj
+ .data          0x00000000        0x0 CMakeFiles/SuperCapControl.dir/Driver/dvc_gpio.cpp.obj
+ .bss           0x00000000        0x0 CMakeFiles/SuperCapControl.dir/Driver/dvc_gpio.cpp.obj
+ .debug_line    0x00000000        0x0 CMakeFiles/SuperCapControl.dir/Driver/dvc_gpio.cpp.obj
+ .debug_str     0x00000000      0x102 CMakeFiles/SuperCapControl.dir/Driver/dvc_gpio.cpp.obj
+ .comment       0x00000000       0x46 CMakeFiles/SuperCapControl.dir/Driver/dvc_gpio.cpp.obj
+ .ARM.attributes
+                0x00000000       0x34 CMakeFiles/SuperCapControl.dir/Driver/dvc_gpio.cpp.obj
+ .text          0x00000000        0x0 CMakeFiles/SuperCapControl.dir/Driver/dvc_pwm.cpp.obj
+ .data          0x00000000        0x0 CMakeFiles/SuperCapControl.dir/Driver/dvc_pwm.cpp.obj
+ .bss           0x00000000        0x0 CMakeFiles/SuperCapControl.dir/Driver/dvc_pwm.cpp.obj
+ .debug_line    0x00000000        0x0 CMakeFiles/SuperCapControl.dir/Driver/dvc_pwm.cpp.obj
+ .debug_str     0x00000000      0x101 CMakeFiles/SuperCapControl.dir/Driver/dvc_pwm.cpp.obj
+ .comment       0x00000000       0x46 CMakeFiles/SuperCapControl.dir/Driver/dvc_pwm.cpp.obj
+ .ARM.attributes
+                0x00000000       0x34 CMakeFiles/SuperCapControl.dir/Driver/dvc_pwm.cpp.obj
+ .text          0x00000000        0x0 CMakeFiles/SuperCapControl.dir/Driver/dvc_uart.cpp.obj
+ .data          0x00000000        0x0 CMakeFiles/SuperCapControl.dir/Driver/dvc_uart.cpp.obj
+ .bss           0x00000000        0x0 CMakeFiles/SuperCapControl.dir/Driver/dvc_uart.cpp.obj
+ .debug_line    0x00000000        0x0 CMakeFiles/SuperCapControl.dir/Driver/dvc_uart.cpp.obj
+ .debug_str     0x00000000      0x102 CMakeFiles/SuperCapControl.dir/Driver/dvc_uart.cpp.obj
+ .comment       0x00000000       0x46 CMakeFiles/SuperCapControl.dir/Driver/dvc_uart.cpp.obj
+ .ARM.attributes
+                0x00000000       0x34 CMakeFiles/SuperCapControl.dir/Driver/dvc_uart.cpp.obj
+ .group         0x00000000       0x14 CMakeFiles/SuperCapControl.dir/Math/algo_pid.cpp.obj
+ .text          0x00000000        0x0 CMakeFiles/SuperCapControl.dir/Math/algo_pid.cpp.obj
+ .data          0x00000000        0x0 CMakeFiles/SuperCapControl.dir/Math/algo_pid.cpp.obj
+ .bss           0x00000000        0x0 CMakeFiles/SuperCapControl.dir/Math/algo_pid.cpp.obj
+ .text._Z9constrainfff
+                0x00000000       0x52 CMakeFiles/SuperCapControl.dir/Math/algo_pid.cpp.obj
+ .ARM.extab.text._Z9constrainfff
+                0x00000000        0x0 CMakeFiles/SuperCapControl.dir/Math/algo_pid.cpp.obj
+ .ARM.exidx.text._Z9constrainfff
+                0x00000000        0x8 CMakeFiles/SuperCapControl.dir/Math/algo_pid.cpp.obj
+ .text._ZN3PID4InitEffffffff
+                0x00000000       0x74 CMakeFiles/SuperCapControl.dir/Math/algo_pid.cpp.obj
+ .ARM.extab.text._ZN3PID4InitEffffffff
+                0x00000000        0x0 CMakeFiles/SuperCapControl.dir/Math/algo_pid.cpp.obj
+ .ARM.exidx.text._ZN3PID4InitEffffffff
+                0x00000000        0x8 CMakeFiles/SuperCapControl.dir/Math/algo_pid.cpp.obj
+ .text._ZN3PID9SetTargetEf
+                0x00000000       0x1e CMakeFiles/SuperCapControl.dir/Math/algo_pid.cpp.obj
+ .ARM.extab.text._ZN3PID9SetTargetEf
+                0x00000000        0x0 CMakeFiles/SuperCapControl.dir/Math/algo_pid.cpp.obj
+ .ARM.exidx.text._ZN3PID9SetTargetEf
+                0x00000000        0x8 CMakeFiles/SuperCapControl.dir/Math/algo_pid.cpp.obj
+ .text._ZN3PID9CalculateEf
+                0x00000000      0x10e CMakeFiles/SuperCapControl.dir/Math/algo_pid.cpp.obj
+ .ARM.extab.text._ZN3PID9CalculateEf
+                0x00000000        0x0 CMakeFiles/SuperCapControl.dir/Math/algo_pid.cpp.obj
+ .ARM.exidx.text._ZN3PID9CalculateEf
+                0x00000000        0x8 CMakeFiles/SuperCapControl.dir/Math/algo_pid.cpp.obj
+ .text._ZN3PID5ClearEv
+                0x00000000       0x34 CMakeFiles/SuperCapControl.dir/Math/algo_pid.cpp.obj
+ .ARM.extab.text._ZN3PID5ClearEv
+                0x00000000        0x0 CMakeFiles/SuperCapControl.dir/Math/algo_pid.cpp.obj
+ .ARM.exidx.text._ZN3PID5ClearEv
+                0x00000000        0x8 CMakeFiles/SuperCapControl.dir/Math/algo_pid.cpp.obj
+ .text._ZN14IncrementalPID4InitEffffffff
+                0x00000000       0x74 CMakeFiles/SuperCapControl.dir/Math/algo_pid.cpp.obj
+ .ARM.extab.text._ZN14IncrementalPID4InitEffffffff
+                0x00000000        0x0 CMakeFiles/SuperCapControl.dir/Math/algo_pid.cpp.obj
+ .ARM.exidx.text._ZN14IncrementalPID4InitEffffffff
+                0x00000000        0x8 CMakeFiles/SuperCapControl.dir/Math/algo_pid.cpp.obj
+ .text._ZN14IncrementalPID9SetTargetEf
+                0x00000000       0x1e CMakeFiles/SuperCapControl.dir/Math/algo_pid.cpp.obj
+ .ARM.extab.text._ZN14IncrementalPID9SetTargetEf
+                0x00000000        0x0 CMakeFiles/SuperCapControl.dir/Math/algo_pid.cpp.obj
+ .ARM.exidx.text._ZN14IncrementalPID9SetTargetEf
+                0x00000000        0x8 CMakeFiles/SuperCapControl.dir/Math/algo_pid.cpp.obj
+ .text._ZN14IncrementalPID9CalculateEf
+                0x00000000      0x118 CMakeFiles/SuperCapControl.dir/Math/algo_pid.cpp.obj
+ .ARM.extab.text._ZN14IncrementalPID9CalculateEf
+                0x00000000        0x0 CMakeFiles/SuperCapControl.dir/Math/algo_pid.cpp.obj
+ .ARM.exidx.text._ZN14IncrementalPID9CalculateEf
+                0x00000000        0x8 CMakeFiles/SuperCapControl.dir/Math/algo_pid.cpp.obj
+ .text._ZN14IncrementalPID5ClearEv
+                0x00000000       0x34 CMakeFiles/SuperCapControl.dir/Math/algo_pid.cpp.obj
+ .ARM.extab.text._ZN14IncrementalPID5ClearEv
+                0x00000000        0x0 CMakeFiles/SuperCapControl.dir/Math/algo_pid.cpp.obj
+ .ARM.exidx.text._ZN14IncrementalPID5ClearEv
+                0x00000000        0x8 CMakeFiles/SuperCapControl.dir/Math/algo_pid.cpp.obj
+ .debug_info    0x00000000      0x8f3 CMakeFiles/SuperCapControl.dir/Math/algo_pid.cpp.obj
+ .debug_abbrev  0x00000000      0x17a CMakeFiles/SuperCapControl.dir/Math/algo_pid.cpp.obj
+ .debug_aranges
+                0x00000000       0x60 CMakeFiles/SuperCapControl.dir/Math/algo_pid.cpp.obj
+ .debug_rnglists
+                0x00000000       0x45 CMakeFiles/SuperCapControl.dir/Math/algo_pid.cpp.obj
+ .debug_line    0x00000000      0x3f8 CMakeFiles/SuperCapControl.dir/Math/algo_pid.cpp.obj
+ .debug_str     0x00000000      0x5d3 CMakeFiles/SuperCapControl.dir/Math/algo_pid.cpp.obj
+ .comment       0x00000000       0x46 CMakeFiles/SuperCapControl.dir/Math/algo_pid.cpp.obj
+ .debug_frame   0x00000000      0x170 CMakeFiles/SuperCapControl.dir/Math/algo_pid.cpp.obj
+ .ARM.attributes
+                0x00000000       0x34 CMakeFiles/SuperCapControl.dir/Math/algo_pid.cpp.obj
+ .text          0x00000000        0x0 CMakeFiles/SuperCapControl.dir/Application/main.cpp.obj
+ .data          0x00000000        0x0 CMakeFiles/SuperCapControl.dir/Application/main.cpp.obj
+ .bss           0x00000000        0x0 CMakeFiles/SuperCapControl.dir/Application/main.cpp.obj
+ .ARM.extab.text.main
+                0x00000000        0x0 CMakeFiles/SuperCapControl.dir/Application/main.cpp.obj
+ .text          0x00000000        0x0 CMakeFiles/SuperCapControl.dir/Application/communication.cpp.obj
+ .data          0x00000000        0x0 CMakeFiles/SuperCapControl.dir/Application/communication.cpp.obj
+ .bss           0x00000000        0x0 CMakeFiles/SuperCapControl.dir/Application/communication.cpp.obj
+ .debug_line    0x00000000        0x0 CMakeFiles/SuperCapControl.dir/Application/communication.cpp.obj
+ .debug_str     0x00000000      0x10c CMakeFiles/SuperCapControl.dir/Application/communication.cpp.obj
+ .comment       0x00000000       0x46 CMakeFiles/SuperCapControl.dir/Application/communication.cpp.obj
+ .ARM.attributes
+                0x00000000       0x34 CMakeFiles/SuperCapControl.dir/Application/communication.cpp.obj
+ .text          0x00000000        0x0 CMakeFiles/SuperCapControl.dir/Application/current.cpp.obj
+ .data          0x00000000        0x0 CMakeFiles/SuperCapControl.dir/Application/current.cpp.obj
+ .bss           0x00000000        0x0 CMakeFiles/SuperCapControl.dir/Application/current.cpp.obj
+ .debug_line    0x00000000        0x0 CMakeFiles/SuperCapControl.dir/Application/current.cpp.obj
+ .debug_str     0x00000000      0x106 CMakeFiles/SuperCapControl.dir/Application/current.cpp.obj
+ .comment       0x00000000       0x46 CMakeFiles/SuperCapControl.dir/Application/current.cpp.obj
+ .ARM.attributes
+                0x00000000       0x34 CMakeFiles/SuperCapControl.dir/Application/current.cpp.obj
+ .text          0x00000000        0x0 CMakeFiles/SuperCapControl.dir/Application/power.cpp.obj
+ .data          0x00000000        0x0 CMakeFiles/SuperCapControl.dir/Application/power.cpp.obj
+ .bss           0x00000000        0x0 CMakeFiles/SuperCapControl.dir/Application/power.cpp.obj
+ .debug_line    0x00000000        0x0 CMakeFiles/SuperCapControl.dir/Application/power.cpp.obj
+ .debug_str     0x00000000      0x104 CMakeFiles/SuperCapControl.dir/Application/power.cpp.obj
+ .comment       0x00000000       0x46 CMakeFiles/SuperCapControl.dir/Application/power.cpp.obj
+ .ARM.attributes
+                0x00000000       0x34 CMakeFiles/SuperCapControl.dir/Application/power.cpp.obj
+ .text          0x00000000        0x0 CMakeFiles/SuperCapControl.dir/Application/voltage.cpp.obj
+ .data          0x00000000        0x0 CMakeFiles/SuperCapControl.dir/Application/voltage.cpp.obj
+ .bss           0x00000000        0x0 CMakeFiles/SuperCapControl.dir/Application/voltage.cpp.obj
+ .debug_line    0x00000000        0x0 CMakeFiles/SuperCapControl.dir/Application/voltage.cpp.obj
+ .debug_str     0x00000000      0x106 CMakeFiles/SuperCapControl.dir/Application/voltage.cpp.obj
+ .comment       0x00000000       0x46 CMakeFiles/SuperCapControl.dir/Application/voltage.cpp.obj
+ .ARM.attributes
+                0x00000000       0x34 CMakeFiles/SuperCapControl.dir/Application/voltage.cpp.obj
+ .text          0x00000000        0x0 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libgcc.a(unwind-arm.o)
+ .data          0x00000000        0x0 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libgcc.a(unwind-arm.o)
+ .bss           0x00000000        0x0 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libgcc.a(unwind-arm.o)
+ .ARM.extab.text.selfrel_offset31
+                0x00000000        0x0 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libgcc.a(unwind-arm.o)
+ .ARM.extab.text.search_EIT_table
+                0x00000000        0x0 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libgcc.a(unwind-arm.o)
+ .ARM.extab.text.__gnu_unwind_get_pr_addr
+                0x00000000        0x0 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libgcc.a(unwind-arm.o)
+ .ARM.extab.text.get_eit_entry
+                0x00000000        0x0 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libgcc.a(unwind-arm.o)
+ .ARM.extab.text.restore_non_core_regs
+                0x00000000        0x0 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libgcc.a(unwind-arm.o)
+ .ARM.extab.text._Unwind_decode_typeinfo_ptr.constprop.0
+                0x00000000        0x0 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libgcc.a(unwind-arm.o)
+ .ARM.extab.text._Unwind_DebugHook
+                0x00000000        0x0 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libgcc.a(unwind-arm.o)
+ .ARM.extab.text.unwind_phase2
+                0x00000000        0x0 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libgcc.a(unwind-arm.o)
+ .ARM.extab.text.unwind_phase2_forced
+                0x00000000        0x0 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libgcc.a(unwind-arm.o)
+ .text._Unwind_GetCFA
+                0x00000000        0x4 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libgcc.a(unwind-arm.o)
+ .ARM.extab.text._Unwind_GetCFA
+                0x00000000        0x0 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libgcc.a(unwind-arm.o)
+ .ARM.exidx.text._Unwind_GetCFA
+                0x00000000        0x8 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libgcc.a(unwind-arm.o)
+ .ARM.extab.text.__gnu_Unwind_RaiseException
+                0x00000000        0x0 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libgcc.a(unwind-arm.o)
+ .ARM.extab.text.__gnu_Unwind_ForcedUnwind
+                0x00000000        0x0 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libgcc.a(unwind-arm.o)
+ .ARM.extab.text.__gnu_Unwind_Resume
+                0x00000000        0x0 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libgcc.a(unwind-arm.o)
+ .text._Unwind_Complete
+                0x00000000        0x4 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libgcc.a(unwind-arm.o)
+ .ARM.extab.text._Unwind_Complete
+                0x00000000        0x0 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libgcc.a(unwind-arm.o)
+ .ARM.exidx.text._Unwind_Complete
+                0x00000000        0x8 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libgcc.a(unwind-arm.o)
+ .text._Unwind_DeleteException
+                0x00000000        0xc D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libgcc.a(unwind-arm.o)
+ .ARM.extab.text._Unwind_DeleteException
+                0x00000000        0x0 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libgcc.a(unwind-arm.o)
+ .ARM.exidx.text._Unwind_DeleteException
+                0x00000000        0x8 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libgcc.a(unwind-arm.o)
+ .ARM.extab.text._Unwind_VRS_Get
+                0x00000000        0x0 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libgcc.a(unwind-arm.o)
+ .ARM.extab.text._Unwind_GetGR
+                0x00000000        0x0 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libgcc.a(unwind-arm.o)
+ .ARM.extab.text._Unwind_VRS_Set
+                0x00000000        0x0 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libgcc.a(unwind-arm.o)
+ .ARM.extab.text._Unwind_SetGR
+                0x00000000        0x0 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libgcc.a(unwind-arm.o)
+ .ARM.extab.text.__gnu_Unwind_Backtrace
+                0x00000000        0x0 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libgcc.a(unwind-arm.o)
+ .ARM.extab.text.__gnu_unwind_pr_common
+                0x00000000        0x0 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libgcc.a(unwind-arm.o)
+ .ARM.extab.text.__aeabi_unwind_cpp_pr0
+                0x00000000        0x0 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libgcc.a(unwind-arm.o)
+ .ARM.extab.text.__aeabi_unwind_cpp_pr1
+                0x00000000        0x0 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libgcc.a(unwind-arm.o)
+ .ARM.extab.text.__aeabi_unwind_cpp_pr2
+                0x00000000        0x0 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libgcc.a(unwind-arm.o)
+ .ARM.extab.text._Unwind_VRS_Pop
+                0x00000000        0x0 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libgcc.a(unwind-arm.o)
+ .data          0x00000000        0x0 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libgcc.a(libunwind.o)
+ .bss           0x00000000        0x0 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libgcc.a(libunwind.o)
+ .text          0x00000000        0x0 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libgcc.a(pr-support.o)
+ .data          0x00000000        0x0 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libgcc.a(pr-support.o)
+ .bss           0x00000000        0x0 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libgcc.a(pr-support.o)
+ .ARM.extab.text.next_unwind_byte
+                0x00000000        0x0 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libgcc.a(pr-support.o)
+ .text._Unwind_GetGR.constprop.0
+                0x00000000       0x1c D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libgcc.a(pr-support.o)
+ .ARM.extab.text._Unwind_GetGR.constprop.0
+                0x00000000        0x0 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libgcc.a(pr-support.o)
+ .ARM.exidx.text._Unwind_GetGR.constprop.0
+                0x00000000        0x8 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libgcc.a(pr-support.o)
+ .text.unwind_UCB_from_context
+                0x00000000        0x4 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libgcc.a(pr-support.o)
+ .ARM.extab.text.unwind_UCB_from_context
+                0x00000000        0x0 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libgcc.a(pr-support.o)
+ .ARM.exidx.text.unwind_UCB_from_context
+                0x00000000        0x8 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libgcc.a(pr-support.o)
+ .ARM.extab.text.__gnu_unwind_execute
+                0x00000000        0x0 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libgcc.a(pr-support.o)
+ .text.__gnu_unwind_frame
+                0x00000000       0x2c D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libgcc.a(pr-support.o)
+ .ARM.extab.text.__gnu_unwind_frame
+                0x00000000        0x0 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libgcc.a(pr-support.o)
+ .ARM.exidx.text.__gnu_unwind_frame
+                0x00000000        0x8 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libgcc.a(pr-support.o)
+ .text._Unwind_GetRegionStart
+                0x00000000        0xc D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libgcc.a(pr-support.o)
+ .ARM.extab.text._Unwind_GetRegionStart
+                0x00000000        0xc D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libgcc.a(pr-support.o)
+ .ARM.exidx.text._Unwind_GetRegionStart
+                0x00000000        0x8 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libgcc.a(pr-support.o)
+ .text._Unwind_GetLanguageSpecificData
+                0x00000000       0x14 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libgcc.a(pr-support.o)
+ .ARM.extab.text._Unwind_GetLanguageSpecificData
+                0x00000000        0xc D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libgcc.a(pr-support.o)
+ .ARM.exidx.text._Unwind_GetLanguageSpecificData
+                0x00000000        0x8 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libgcc.a(pr-support.o)
+ .text.unlikely._Unwind_GetDataRelBase
+                0x00000000        0x6 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libgcc.a(pr-support.o)
+ .ARM.extab.text.unlikely._Unwind_GetDataRelBase
+                0x00000000        0x0 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libgcc.a(pr-support.o)
+ .ARM.exidx.text.unlikely._Unwind_GetDataRelBase
+                0x00000000        0x8 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libgcc.a(pr-support.o)
+ .text.unlikely._Unwind_GetTextRelBase
+                0x00000000        0x6 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libgcc.a(pr-support.o)
+ .ARM.extab.text.unlikely._Unwind_GetTextRelBase
+                0x00000000        0x0 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libgcc.a(pr-support.o)
+ .ARM.exidx.text.unlikely._Unwind_GetTextRelBase
+                0x00000000        0x8 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libgcc.a(pr-support.o)
+ .text          0x00000000        0x0 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libg.a(libc_a-abort.o)
+ .data          0x00000000        0x0 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libg.a(libc_a-abort.o)
+ .bss           0x00000000        0x0 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libg.a(libc_a-abort.o)
+ .text          0x00000000        0x0 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libg.a(libc_a-signal.o)
+ .data          0x00000000        0x0 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libg.a(libc_a-signal.o)
+ .bss           0x00000000        0x0 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libg.a(libc_a-signal.o)
+ .text._init_signal_r
+                0x00000000       0x30 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libg.a(libc_a-signal.o)
+ .text._signal_r
+                0x00000000       0x50 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libg.a(libc_a-signal.o)
+ .text._raise_r
+                0x00000000       0x54 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libg.a(libc_a-signal.o)
+ .text.__sigtramp_r
+                0x00000000       0x64 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libg.a(libc_a-signal.o)
+ .text.signal   0x00000000       0x50 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libg.a(libc_a-signal.o)
+ .text._init_signal
+                0x00000000       0x38 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libg.a(libc_a-signal.o)
+ .text.__sigtramp
+                0x00000000       0x64 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libg.a(libc_a-signal.o)
+ .text          0x00000000        0x0 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libg.a(libc_a-impure.o)
+ .data          0x00000000        0x0 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libg.a(libc_a-impure.o)
+ .bss           0x00000000        0x0 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libg.a(libc_a-impure.o)
+ .text          0x00000000        0x0 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libg.a(libc_a-signalr.o)
+ .data          0x00000000        0x0 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libg.a(libc_a-signalr.o)
+ .bss           0x00000000        0x0 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libg.a(libc_a-signalr.o)
+ .text          0x00000000        0x0 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libg.a(libc_a-init.o)
+ .data          0x00000000        0x0 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libg.a(libc_a-init.o)
+ .bss           0x00000000        0x0 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libg.a(libc_a-init.o)
+ .data          0x00000000        0x0 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libg.a(libc_a-memcpy.o)
+ .bss           0x00000000        0x0 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libg.a(libc_a-memcpy.o)
+ .ARM.extab     0x00000000        0x0 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libg.a(libc_a-memcpy.o)
+ .text          0x00000000        0x0 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libg.a(libc_a-mallocr.o)
+ .data          0x00000000        0x0 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libg.a(libc_a-mallocr.o)
+ .bss           0x00000000        0x0 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libg.a(libc_a-mallocr.o)
+ .text._malloc_r
+                0x00000000      0x598 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libg.a(libc_a-mallocr.o)
+ .bss.__malloc_current_mallinfo
+                0x00000000       0x28 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libg.a(libc_a-mallocr.o)
+ .bss.__malloc_max_total_mem
+                0x00000000        0x4 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libg.a(libc_a-mallocr.o)
+ .bss.__malloc_max_sbrked_mem
+                0x00000000        0x4 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libg.a(libc_a-mallocr.o)
+ .data.__malloc_sbrk_base
+                0x00000000        0x4 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libg.a(libc_a-mallocr.o)
+ .bss.__malloc_top_pad
+                0x00000000        0x4 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libg.a(libc_a-mallocr.o)
+ .data.__malloc_trim_threshold
+                0x00000000        0x4 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libg.a(libc_a-mallocr.o)
+ .data.__malloc_av_
+                0x00000000      0x408 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libg.a(libc_a-mallocr.o)
+ .debug_frame   0x00000000       0x4c D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libg.a(libc_a-mallocr.o)
+ .ARM.attributes
+                0x00000000       0x34 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libg.a(libc_a-mallocr.o)
+ .text          0x00000000        0x0 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libg.a(libc_a-mlock.o)
+ .data          0x00000000        0x0 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libg.a(libc_a-mlock.o)
+ .bss           0x00000000        0x0 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libg.a(libc_a-mlock.o)
+ .text.__malloc_lock
+                0x00000000        0xc D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libg.a(libc_a-mlock.o)
+ .text.__malloc_unlock
+                0x00000000        0xc D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libg.a(libc_a-mlock.o)
+ .debug_frame   0x00000000       0x30 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libg.a(libc_a-mlock.o)
+ .ARM.attributes
+                0x00000000       0x34 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libg.a(libc_a-mlock.o)
+ .text          0x00000000        0x0 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libg.a(libc_a-findfp.o)
+ .data          0x00000000        0x0 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libg.a(libc_a-findfp.o)
+ .bss           0x00000000        0x0 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libg.a(libc_a-findfp.o)
+ .text.stdio_exit_handler
+                0x00000000       0x18 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libg.a(libc_a-findfp.o)
+ .text.cleanup_stdio
+                0x00000000       0x40 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libg.a(libc_a-findfp.o)
+ .text.__fp_lock
+                0x00000000       0x1c D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libg.a(libc_a-findfp.o)
+ .text.__fp_unlock
+                0x00000000       0x1c D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libg.a(libc_a-findfp.o)
+ .text.global_stdio_init.part.0
+                0x00000000       0xf0 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libg.a(libc_a-findfp.o)
+ .text.__sfp    0x00000000       0xc0 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libg.a(libc_a-findfp.o)
+ .text.__sinit  0x00000000       0x3c D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libg.a(libc_a-findfp.o)
+ .text.__sfp_lock_acquire
+                0x00000000        0xc D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libg.a(libc_a-findfp.o)
+ .text.__sfp_lock_release
+                0x00000000        0xc D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libg.a(libc_a-findfp.o)
+ .text.__fp_lock_all
+                0x00000000       0x24 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libg.a(libc_a-findfp.o)
+ .text.__fp_unlock_all
+                0x00000000       0x24 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libg.a(libc_a-findfp.o)
+ .data.__sglue  0x00000000        0xc D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libg.a(libc_a-findfp.o)
+ .bss.__stdio_exit_handler
+                0x00000000        0x4 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libg.a(libc_a-findfp.o)
+ .text          0x00000000        0x0 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libg.a(libc_a-fwalk.o)
+ .data          0x00000000        0x0 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libg.a(libc_a-fwalk.o)
+ .bss           0x00000000        0x0 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libg.a(libc_a-fwalk.o)
+ .text._fwalk_sglue
+                0x00000000       0x44 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libg.a(libc_a-fwalk.o)
+ .debug_frame   0x00000000       0x34 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libg.a(libc_a-fwalk.o)
+ .ARM.attributes
+                0x00000000       0x34 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libg.a(libc_a-fwalk.o)
+ .text          0x00000000        0x0 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libg.a(libc_a-stdio.o)
+ .data          0x00000000        0x0 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libg.a(libc_a-stdio.o)
+ .bss           0x00000000        0x0 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libg.a(libc_a-stdio.o)
+ .text.__sread  0x00000000       0x24 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libg.a(libc_a-stdio.o)
+ .text.__seofread
+                0x00000000        0x4 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libg.a(libc_a-stdio.o)
+ .text.__swrite
+                0x00000000       0x40 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libg.a(libc_a-stdio.o)
+ .text.__sseek  0x00000000       0x24 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libg.a(libc_a-stdio.o)
+ .text.__sclose
+                0x00000000        0x8 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libg.a(libc_a-stdio.o)
+ .debug_frame   0x00000000       0x8c D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libg.a(libc_a-stdio.o)
+ .ARM.attributes
+                0x00000000       0x34 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libg.a(libc_a-stdio.o)
+ .text          0x00000000        0x0 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libg.a(libc_a-memset.o)
+ .data          0x00000000        0x0 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libg.a(libc_a-memset.o)
+ .bss           0x00000000        0x0 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libg.a(libc_a-memset.o)
+ .text.memset   0x00000000       0x9c D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libg.a(libc_a-memset.o)
+ .debug_frame   0x00000000       0x2c D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libg.a(libc_a-memset.o)
+ .ARM.attributes
+                0x00000000       0x34 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libg.a(libc_a-memset.o)
+ .text          0x00000000        0x0 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libg.a(libc_a-closer.o)
+ .data          0x00000000        0x0 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libg.a(libc_a-closer.o)
+ .bss           0x00000000        0x0 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libg.a(libc_a-closer.o)
+ .text._close_r
+                0x00000000       0x24 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libg.a(libc_a-closer.o)
+ .debug_frame   0x00000000       0x2c D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libg.a(libc_a-closer.o)
+ .ARM.attributes
+                0x00000000       0x34 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libg.a(libc_a-closer.o)
+ .text          0x00000000        0x0 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libg.a(libc_a-reent.o)
+ .data          0x00000000        0x0 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libg.a(libc_a-reent.o)
+ .bss           0x00000000        0x0 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libg.a(libc_a-reent.o)
+ .text._reclaim_reent
+                0x00000000       0x6c D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libg.a(libc_a-reent.o)
+ .text          0x00000000        0x0 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libg.a(libc_a-lseekr.o)
+ .data          0x00000000        0x0 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libg.a(libc_a-lseekr.o)
+ .bss           0x00000000        0x0 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libg.a(libc_a-lseekr.o)
+ .text._lseek_r
+                0x00000000       0x2c D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libg.a(libc_a-lseekr.o)
+ .debug_frame   0x00000000       0x2c D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libg.a(libc_a-lseekr.o)
+ .ARM.attributes
+                0x00000000       0x34 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libg.a(libc_a-lseekr.o)
+ .text          0x00000000        0x0 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libg.a(libc_a-readr.o)
+ .data          0x00000000        0x0 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libg.a(libc_a-readr.o)
+ .bss           0x00000000        0x0 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libg.a(libc_a-readr.o)
+ .text._read_r  0x00000000       0x2c D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libg.a(libc_a-readr.o)
+ .debug_frame   0x00000000       0x2c D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libg.a(libc_a-readr.o)
+ .ARM.attributes
+                0x00000000       0x34 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libg.a(libc_a-readr.o)
+ .text          0x00000000        0x0 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libg.a(libc_a-sbrkr.o)
+ .data          0x00000000        0x0 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libg.a(libc_a-sbrkr.o)
+ .bss           0x00000000        0x0 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libg.a(libc_a-sbrkr.o)
+ .text._sbrk_r  0x00000000       0x24 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libg.a(libc_a-sbrkr.o)
+ .debug_frame   0x00000000       0x2c D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libg.a(libc_a-sbrkr.o)
+ .ARM.attributes
+                0x00000000       0x34 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libg.a(libc_a-sbrkr.o)
+ .text          0x00000000        0x0 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libg.a(libc_a-writer.o)
+ .data          0x00000000        0x0 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libg.a(libc_a-writer.o)
+ .bss           0x00000000        0x0 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libg.a(libc_a-writer.o)
+ .text._write_r
+                0x00000000       0x2c D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libg.a(libc_a-writer.o)
+ .debug_frame   0x00000000       0x2c D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libg.a(libc_a-writer.o)
+ .ARM.attributes
+                0x00000000       0x34 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libg.a(libc_a-writer.o)
+ .text          0x00000000        0x0 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libg.a(libc_a-lock.o)
+ .data          0x00000000        0x0 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libg.a(libc_a-lock.o)
+ .bss           0x00000000        0x0 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libg.a(libc_a-lock.o)
+ .text.__retarget_lock_init
+                0x00000000        0x4 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libg.a(libc_a-lock.o)
+ .text.__retarget_lock_init_recursive
+                0x00000000        0x4 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libg.a(libc_a-lock.o)
+ .text.__retarget_lock_close
+                0x00000000        0x4 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libg.a(libc_a-lock.o)
+ .text.__retarget_lock_close_recursive
+                0x00000000        0x4 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libg.a(libc_a-lock.o)
+ .text.__retarget_lock_acquire
+                0x00000000        0x4 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libg.a(libc_a-lock.o)
+ .text.__retarget_lock_acquire_recursive
+                0x00000000        0x4 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libg.a(libc_a-lock.o)
+ .text.__retarget_lock_try_acquire
+                0x00000000        0x4 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libg.a(libc_a-lock.o)
+ .text.__retarget_lock_try_acquire_recursive
+                0x00000000        0x4 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libg.a(libc_a-lock.o)
+ .text.__retarget_lock_release
+                0x00000000        0x4 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libg.a(libc_a-lock.o)
+ .text.__retarget_lock_release_recursive
+                0x00000000        0x4 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libg.a(libc_a-lock.o)
+ .bss.__lock___arc4random_mutex
+                0x00000000        0x1 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libg.a(libc_a-lock.o)
+ .bss.__lock___dd_hash_mutex
+                0x00000000        0x1 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libg.a(libc_a-lock.o)
+ .bss.__lock___tz_mutex
+                0x00000000        0x1 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libg.a(libc_a-lock.o)
+ .bss.__lock___env_recursive_mutex
+                0x00000000        0x1 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libg.a(libc_a-lock.o)
+ .bss.__lock___malloc_recursive_mutex
+                0x00000000        0x1 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libg.a(libc_a-lock.o)
+ .bss.__lock___at_quick_exit_mutex
+                0x00000000        0x1 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libg.a(libc_a-lock.o)
+ .bss.__lock___atexit_recursive_mutex
+                0x00000000        0x1 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libg.a(libc_a-lock.o)
+ .bss.__lock___sfp_recursive_mutex
+                0x00000000        0x1 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libg.a(libc_a-lock.o)
+ .debug_frame   0x00000000       0xb0 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libg.a(libc_a-lock.o)
+ .ARM.attributes
+                0x00000000       0x34 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libg.a(libc_a-lock.o)
+ .text          0x00000000        0x0 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libg.a(libc_a-sysconf.o)
+ .data          0x00000000        0x0 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libg.a(libc_a-sysconf.o)
+ .bss           0x00000000        0x0 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libg.a(libc_a-sysconf.o)
+ .text.sysconf  0x00000000       0x1c D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libg.a(libc_a-sysconf.o)
+ .debug_frame   0x00000000       0x28 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libg.a(libc_a-sysconf.o)
+ .ARM.attributes
+                0x00000000       0x34 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libg.a(libc_a-sysconf.o)
+ .text          0x00000000        0x0 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libg.a(libc_a-freer.o)
+ .data          0x00000000        0x0 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libg.a(libc_a-freer.o)
+ .bss           0x00000000        0x0 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libg.a(libc_a-freer.o)
+ .text._malloc_trim_r
+                0x00000000       0xb8 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libg.a(libc_a-freer.o)
+ .text._free_r  0x00000000      0x1f0 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libg.a(libc_a-freer.o)
+ .debug_frame   0x00000000       0x84 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libg.a(libc_a-freer.o)
+ .ARM.attributes
+                0x00000000       0x34 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libg.a(libc_a-freer.o)
+ .text          0x00000000        0x0 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libg.a(libc_a-fclose.o)
+ .data          0x00000000        0x0 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libg.a(libc_a-fclose.o)
+ .bss           0x00000000        0x0 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libg.a(libc_a-fclose.o)
+ .text._fclose_r
+                0x00000000       0xc0 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libg.a(libc_a-fclose.o)
+ .text.fclose   0x00000000       0x10 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libg.a(libc_a-fclose.o)
+ .debug_frame   0x00000000       0x3c D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libg.a(libc_a-fclose.o)
+ .ARM.attributes
+                0x00000000       0x34 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libg.a(libc_a-fclose.o)
+ .text          0x00000000        0x0 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libg.a(libc_a-fflush.o)
+ .data          0x00000000        0x0 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libg.a(libc_a-fflush.o)
+ .bss           0x00000000        0x0 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libg.a(libc_a-fflush.o)
+ .text.__sflush_r
+                0x00000000      0x134 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libg.a(libc_a-fflush.o)
+ .text._fflush_r
+                0x00000000       0x54 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libg.a(libc_a-fflush.o)
+ .text.fflush   0x00000000       0x74 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libg.a(libc_a-fflush.o)
+ .debug_frame   0x00000000       0x70 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libg.a(libc_a-fflush.o)
+ .ARM.attributes
+                0x00000000       0x34 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libg.a(libc_a-fflush.o)
+ .text          0x00000000        0x0 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libg.a(libc_a-errno.o)
+ .data          0x00000000        0x0 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libg.a(libc_a-errno.o)
+ .bss           0x00000000        0x0 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libg.a(libc_a-errno.o)
+ .text.__errno  0x00000000        0xc D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libg.a(libc_a-errno.o)
+ .debug_frame   0x00000000       0x20 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libg.a(libc_a-errno.o)
+ .ARM.attributes
+                0x00000000       0x34 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libg.a(libc_a-errno.o)
+ .text          0x00000000        0x0 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libnosys.a(close.o)
+ .data          0x00000000        0x0 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libnosys.a(close.o)
+ .bss           0x00000000        0x0 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libnosys.a(close.o)
+ .text._close   0x00000000       0x10 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libnosys.a(close.o)
+ .gnu.warning._close
+                0x00000000        0x0 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libnosys.a(close.o)
+ .debug_frame   0x00000000       0x20 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libnosys.a(close.o)
+ .ARM.attributes
+                0x00000000       0x34 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libnosys.a(close.o)
+ .text          0x00000000        0x0 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libnosys.a(getpid.o)
+ .data          0x00000000        0x0 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libnosys.a(getpid.o)
+ .bss           0x00000000        0x0 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libnosys.a(getpid.o)
+ .gnu.warning._getpid
+                0x00000000        0x0 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libnosys.a(getpid.o)
+ .text          0x00000000        0x0 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libnosys.a(kill.o)
+ .data          0x00000000        0x0 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libnosys.a(kill.o)
+ .bss           0x00000000        0x0 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libnosys.a(kill.o)
+ .gnu.warning._kill
+                0x00000000        0x0 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libnosys.a(kill.o)
+ .text          0x00000000        0x0 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libnosys.a(lseek.o)
+ .data          0x00000000        0x0 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libnosys.a(lseek.o)
+ .bss           0x00000000        0x0 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libnosys.a(lseek.o)
+ .text._lseek   0x00000000       0x10 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libnosys.a(lseek.o)
+ .gnu.warning._lseek
+                0x00000000        0x0 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libnosys.a(lseek.o)
+ .debug_frame   0x00000000       0x20 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libnosys.a(lseek.o)
+ .ARM.attributes
+                0x00000000       0x34 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libnosys.a(lseek.o)
+ .text          0x00000000        0x0 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libnosys.a(read.o)
+ .data          0x00000000        0x0 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libnosys.a(read.o)
+ .bss           0x00000000        0x0 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libnosys.a(read.o)
+ .text._read    0x00000000       0x10 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libnosys.a(read.o)
+ .gnu.warning._read
+                0x00000000        0x0 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libnosys.a(read.o)
+ .debug_frame   0x00000000       0x20 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libnosys.a(read.o)
+ .ARM.attributes
+                0x00000000       0x34 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libnosys.a(read.o)
+ .text          0x00000000        0x0 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libnosys.a(sbrk.o)
+ .data          0x00000000        0x0 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libnosys.a(sbrk.o)
+ .bss           0x00000000        0x0 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libnosys.a(sbrk.o)
+ .text._sbrk    0x00000000       0x1c D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libnosys.a(sbrk.o)
+ .bss.heap_end.0
+                0x00000000        0x4 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libnosys.a(sbrk.o)
+ .debug_frame   0x00000000       0x20 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libnosys.a(sbrk.o)
+ .ARM.attributes
+                0x00000000       0x34 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libnosys.a(sbrk.o)
+ .text          0x00000000        0x0 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libnosys.a(write.o)
+ .data          0x00000000        0x0 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libnosys.a(write.o)
+ .bss           0x00000000        0x0 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libnosys.a(write.o)
+ .text._write   0x00000000       0x10 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libnosys.a(write.o)
+ .gnu.warning._write
+                0x00000000        0x0 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libnosys.a(write.o)
+ .debug_frame   0x00000000       0x20 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libnosys.a(write.o)
+ .ARM.attributes
+                0x00000000       0x34 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libnosys.a(write.o)
+ .text          0x00000000        0x0 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libnosys.a(_exit.o)
+ .data          0x00000000        0x0 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libnosys.a(_exit.o)
+ .bss           0x00000000        0x0 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libnosys.a(_exit.o)
+
+Memory Configuration
+
+Name             Origin             Length             Attributes
+FLASH            0x08000000         0x00020000         xr
+RAM              0x20000000         0x00018000         xrw
+CCM              0x10000000         0x00008000         xrw
+*default*        0x00000000         0xffffffff
+
+Linker script and memory map
+
+LOAD CMakeFiles/SuperCapControl.dir/boards/boards.cpp.obj
+LOAD CMakeFiles/SuperCapControl.dir/boards/stm32g4xx/startup_stm32g474cbtx.s.obj
+LOAD CMakeFiles/SuperCapControl.dir/boards/stm32g4xx/system_stm32g4xx.c.obj
+LOAD CMakeFiles/SuperCapControl.dir/Driver/dvc_adc.cpp.obj
+LOAD CMakeFiles/SuperCapControl.dir/Driver/dvc_can.cpp.obj
+LOAD CMakeFiles/SuperCapControl.dir/Driver/dvc_gpio.cpp.obj
+LOAD CMakeFiles/SuperCapControl.dir/Driver/dvc_pwm.cpp.obj
+LOAD CMakeFiles/SuperCapControl.dir/Driver/dvc_uart.cpp.obj
+LOAD CMakeFiles/SuperCapControl.dir/Math/algo_pid.cpp.obj
+LOAD CMakeFiles/SuperCapControl.dir/Application/main.cpp.obj
+LOAD CMakeFiles/SuperCapControl.dir/Application/communication.cpp.obj
+LOAD CMakeFiles/SuperCapControl.dir/Application/current.cpp.obj
+LOAD CMakeFiles/SuperCapControl.dir/Application/power.cpp.obj
+LOAD CMakeFiles/SuperCapControl.dir/Application/voltage.cpp.obj
+LOAD D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libstdc++.a
+LOAD D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libm.a
+START GROUP
+LOAD D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libgcc.a
+LOAD D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libg.a
+LOAD D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libc.a
+END GROUP
+START GROUP
+LOAD D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libgcc.a
+LOAD D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libc.a
+LOAD D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libnosys.a
+END GROUP
+                0x20018000                        _estack = (ORIGIN (RAM) + LENGTH (RAM))
+
+.isr_vector     0x08000000      0x1d8
+ *(.isr_vector)
+ .isr_vector    0x08000000      0x1d8 CMakeFiles/SuperCapControl.dir/boards/stm32g4xx/startup_stm32g474cbtx.s.obj
+                0x08000000                g_pfnVectors
+
+.text           0x080001d8     0x155c
+ *(.text*)
+ .text._Z17ADC_Configurationv
+                0x080001d8       0x6c CMakeFiles/SuperCapControl.dir/boards/boards.cpp.obj
+                0x080001d8                ADC_Configuration()
+ .text._Z17CAN_Configurationv
+                0x08000244       0x48 CMakeFiles/SuperCapControl.dir/boards/boards.cpp.obj
+                0x08000244                CAN_Configuration()
+ .text._Z18GPIO_Configurationv
+                0x0800028c       0x58 CMakeFiles/SuperCapControl.dir/boards/boards.cpp.obj
+                0x0800028c                GPIO_Configuration()
+ .text._Z17RCC_Configurationv
+                0x080002e4      0x16c CMakeFiles/SuperCapControl.dir/boards/boards.cpp.obj
+                0x080002e4                RCC_Configuration()
+ .text._Z17TIM_Configurationv
+                0x08000450       0x60 CMakeFiles/SuperCapControl.dir/boards/boards.cpp.obj
+                0x08000450                TIM_Configuration()
+ .text._Z18UART_Configurationv
+                0x080004b0       0x48 CMakeFiles/SuperCapControl.dir/boards/boards.cpp.obj
+                0x080004b0                UART_Configuration()
+ .text._Z20System_Configurationv
+                0x080004f8       0x20 CMakeFiles/SuperCapControl.dir/boards/boards.cpp.obj
+                0x080004f8                System_Configuration()
+ .text.Reset_Handler
+                0x08000518       0x50 CMakeFiles/SuperCapControl.dir/boards/stm32g4xx/startup_stm32g474cbtx.s.obj
+                0x08000518                Reset_Handler
+ .text.Default_Handler
+                0x08000568        0x2 CMakeFiles/SuperCapControl.dir/boards/stm32g4xx/startup_stm32g474cbtx.s.obj
+                0x08000568                RTC_Alarm_IRQHandler
+                0x08000568                EXTI2_IRQHandler
+                0x08000568                TIM8_TRG_COM_IRQHandler
+                0x08000568                TIM8_CC_IRQHandler
+                0x08000568                HRTIM1_Master_IRQHandler
+                0x08000568                DebugMon_Handler
+                0x08000568                SPI4_IRQHandler
+                0x08000568                FDCAN3_IT0_IRQHandler
+                0x08000568                TIM1_CC_IRQHandler
+                0x08000568                HardFault_Handler
+                0x08000568                HRTIM1_FLT_IRQHandler
+                0x08000568                HRTIM1_TIMF_IRQHandler
+                0x08000568                USB_HP_IRQHandler
+                0x08000568                CORDIC_IRQHandler
+                0x08000568                SysTick_Handler
+                0x08000568                HRTIM1_TIMD_IRQHandler
+                0x08000568                PendSV_Handler
+                0x08000568                DMA2_Channel8_IRQHandler
+                0x08000568                NMI_Handler
+                0x08000568                EXTI3_IRQHandler
+                0x08000568                I2C3_ER_IRQHandler
+                0x08000568                EXTI0_IRQHandler
+                0x08000568                I2C2_EV_IRQHandler
+                0x08000568                FPU_IRQHandler
+                0x08000568                FDCAN1_IT1_IRQHandler
+                0x08000568                TIM1_UP_TIM16_IRQHandler
+                0x08000568                UsageFault_Handler
+                0x08000568                ADC1_2_IRQHandler
+                0x08000568                HRTIM1_TIME_IRQHandler
+                0x08000568                SPI1_IRQHandler
+                0x08000568                TIM6_DAC_IRQHandler
+                0x08000568                HRTIM1_TIMC_IRQHandler
+                0x08000568                TIM8_UP_IRQHandler
+                0x08000568                DMA2_Channel2_IRQHandler
+                0x08000568                DMA1_Channel4_IRQHandler
+                0x08000568                TIM20_TRG_COM_IRQHandler
+                0x08000568                USART3_IRQHandler
+                0x08000568                DMA1_Channel7_IRQHandler
+                0x08000568                UART5_IRQHandler
+                0x08000568                ADC3_IRQHandler
+                0x08000568                TIM4_IRQHandler
+                0x08000568                DMA2_Channel1_IRQHandler
+                0x08000568                QUADSPI_IRQHandler
+                0x08000568                I2C1_EV_IRQHandler
+                0x08000568                DMA1_Channel6_IRQHandler
+                0x08000568                UART4_IRQHandler
+                0x08000568                DMA2_Channel4_IRQHandler
+                0x08000568                TIM3_IRQHandler
+                0x08000568                RCC_IRQHandler
+                0x08000568                TIM20_UP_IRQHandler
+                0x08000568                DMA1_Channel1_IRQHandler
+                0x08000568                Default_Handler
+                0x08000568                DMA2_Channel7_IRQHandler
+                0x08000568                RTC_TAMP_LSECSS_IRQHandler
+                0x08000568                FMAC_IRQHandler
+                0x08000568                EXTI15_10_IRQHandler
+                0x08000568                DMA1_Channel8_IRQHandler
+                0x08000568                HRTIM1_TIMA_IRQHandler
+                0x08000568                TIM7_DAC_IRQHandler
+                0x08000568                FDCAN3_IT1_IRQHandler
+                0x08000568                TIM5_IRQHandler
+                0x08000568                UCPD1_IRQHandler
+                0x08000568                I2C3_EV_IRQHandler
+                0x08000568                EXTI9_5_IRQHandler
+                0x08000568                RTC_WKUP_IRQHandler
+                0x08000568                PVD_PVM_IRQHandler
+                0x08000568                SPI2_IRQHandler
+                0x08000568                MemManage_Handler
+                0x08000568                ADC5_IRQHandler
+                0x08000568                SVC_Handler
+                0x08000568                DMA2_Channel5_IRQHandler
+                0x08000568                CRS_IRQHandler
+                0x08000568                DMA1_Channel5_IRQHandler
+                0x08000568                USB_LP_IRQHandler
+                0x08000568                EXTI4_IRQHandler
+                0x08000568                RNG_IRQHandler
+                0x08000568                HRTIM1_TIMB_IRQHandler
+                0x08000568                TIM1_TRG_COM_TIM17_IRQHandler
+                0x08000568                FDCAN2_IT1_IRQHandler
+                0x08000568                DMA1_Channel3_IRQHandler
+                0x08000568                ADC4_IRQHandler
+                0x08000568                WWDG_IRQHandler
+                0x08000568                I2C4_EV_IRQHandler
+                0x08000568                FDCAN2_IT0_IRQHandler
+                0x08000568                LPUART1_IRQHandler
+                0x08000568                DMA2_Channel6_IRQHandler
+                0x08000568                FDCAN1_IT0_IRQHandler
+                0x08000568                TIM2_IRQHandler
+                0x08000568                COMP7_IRQHandler
+                0x08000568                COMP1_2_3_IRQHandler
+                0x08000568                EXTI1_IRQHandler
+                0x08000568                USART2_IRQHandler
+                0x08000568                COMP4_5_6_IRQHandler
+                0x08000568                TIM20_BRK_IRQHandler
+                0x08000568                I2C2_ER_IRQHandler
+                0x08000568                DMA1_Channel2_IRQHandler
+                0x08000568                TIM8_BRK_IRQHandler
+                0x08000568                FLASH_IRQHandler
+                0x08000568                TIM20_CC_IRQHandler
+                0x08000568                BusFault_Handler
+                0x08000568                USART1_IRQHandler
+                0x08000568                SPI3_IRQHandler
+                0x08000568                I2C1_ER_IRQHandler
+                0x08000568                FMC_IRQHandler
+                0x08000568                LPTIM1_IRQHandler
+                0x08000568                DMAMUX_OVR_IRQHandler
+                0x08000568                I2C4_ER_IRQHandler
+                0x08000568                USBWakeUp_IRQHandler
+                0x08000568                SAI1_IRQHandler
+                0x08000568                DMA2_Channel3_IRQHandler
+                0x08000568                TIM1_BRK_TIM15_IRQHandler
+ *fill*         0x0800056a        0x2 
+ .text.SystemInit
+                0x0800056c       0x24 CMakeFiles/SuperCapControl.dir/boards/stm32g4xx/system_stm32g4xx.c.obj
+                0x0800056c                SystemInit
+ .text.main     0x08000590        0xa CMakeFiles/SuperCapControl.dir/Application/main.cpp.obj
+                0x08000590                main
+ *fill*         0x0800059a        0x2 
+ .text.selfrel_offset31
+                0x0800059c       0x14 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libgcc.a(unwind-arm.o)
+ .text.search_EIT_table
+                0x080005b0       0x68 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libgcc.a(unwind-arm.o)
+ .text.__gnu_unwind_get_pr_addr
+                0x08000618       0x28 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libgcc.a(unwind-arm.o)
+ .text.get_eit_entry
+                0x08000640       0x98 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libgcc.a(unwind-arm.o)
+ .text.restore_non_core_regs
+                0x080006d8       0x58 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libgcc.a(unwind-arm.o)
+ .text._Unwind_decode_typeinfo_ptr.constprop.0
+                0x08000730        0xc D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libgcc.a(unwind-arm.o)
+ .text._Unwind_DebugHook
+                0x0800073c        0x4 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libgcc.a(unwind-arm.o)
+ .text.unwind_phase2
+                0x08000740       0x3c D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libgcc.a(unwind-arm.o)
+ .text.unwind_phase2_forced
+                0x0800077c       0xdc D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libgcc.a(unwind-arm.o)
+ .text.__gnu_Unwind_RaiseException
+                0x08000858       0x6c D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libgcc.a(unwind-arm.o)
+                0x08000858                __gnu_Unwind_RaiseException
+ .text.__gnu_Unwind_ForcedUnwind
+                0x080008c4       0x10 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libgcc.a(unwind-arm.o)
+                0x080008c4                __gnu_Unwind_ForcedUnwind
+ .text.__gnu_Unwind_Resume
+                0x080008d4       0x44 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libgcc.a(unwind-arm.o)
+                0x080008d4                __gnu_Unwind_Resume
+ .text.__gnu_Unwind_Resume_or_Rethrow
+                0x08000918       0x1c D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libgcc.a(unwind-arm.o)
+                0x08000918                __gnu_Unwind_Resume_or_Rethrow
+ .text._Unwind_VRS_Get
+                0x08000934       0x34 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libgcc.a(unwind-arm.o)
+                0x08000934                _Unwind_VRS_Get
+ .text._Unwind_GetGR
+                0x08000968       0x1c D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libgcc.a(unwind-arm.o)
+ .text._Unwind_VRS_Set
+                0x08000984       0x34 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libgcc.a(unwind-arm.o)
+                0x08000984                _Unwind_VRS_Set
+ .text._Unwind_SetGR
+                0x080009b8       0x18 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libgcc.a(unwind-arm.o)
+ .text.__gnu_Unwind_Backtrace
+                0x080009d0       0x90 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libgcc.a(unwind-arm.o)
+                0x080009d0                __gnu_Unwind_Backtrace
+ .text.__gnu_unwind_pr_common
+                0x08000a60      0x2a8 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libgcc.a(unwind-arm.o)
+ .text.__aeabi_unwind_cpp_pr0
+                0x08000d08        0x8 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libgcc.a(unwind-arm.o)
+                0x08000d08                __aeabi_unwind_cpp_pr0
+ .text.__aeabi_unwind_cpp_pr1
+                0x08000d10        0x8 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libgcc.a(unwind-arm.o)
+                0x08000d10                __aeabi_unwind_cpp_pr1
+ .text.__aeabi_unwind_cpp_pr2
+                0x08000d18        0x8 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libgcc.a(unwind-arm.o)
+                0x08000d18                __aeabi_unwind_cpp_pr2
+ .text._Unwind_VRS_Pop
+                0x08000d20      0x2ec D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libgcc.a(unwind-arm.o)
+                0x08000d20                _Unwind_VRS_Pop
+ .text          0x0800100c      0x1ac D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libgcc.a(libunwind.o)
+                0x0800100c                __restore_core_regs
+                0x0800100c                restore_core_regs
+                0x08001024                __gnu_Unwind_Restore_VFP
+                0x0800102c                __gnu_Unwind_Save_VFP
+                0x08001034                __gnu_Unwind_Restore_VFP_D
+                0x0800103c                __gnu_Unwind_Save_VFP_D
+                0x08001044                __gnu_Unwind_Restore_VFP_D_16_to_31
+                0x0800104c                __gnu_Unwind_Save_VFP_D_16_to_31
+                0x08001054                __gnu_Unwind_Restore_WMMXD
+                0x08001098                __gnu_Unwind_Save_WMMXD
+                0x080010dc                __gnu_Unwind_Restore_WMMXC
+                0x080010f0                __gnu_Unwind_Save_WMMXC
+                0x08001104                ___Unwind_RaiseException
+                0x08001104                _Unwind_RaiseException
+                0x08001128                _Unwind_Resume
+                0x08001128                ___Unwind_Resume
+                0x0800114c                _Unwind_Resume_or_Rethrow
+                0x0800114c                ___Unwind_Resume_or_Rethrow
+                0x08001170                _Unwind_ForcedUnwind
+                0x08001170                ___Unwind_ForcedUnwind
+                0x08001194                ___Unwind_Backtrace
+                0x08001194                _Unwind_Backtrace
+ .text.next_unwind_byte
+                0x080011b8       0x38 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libgcc.a(pr-support.o)
+ .text.__gnu_unwind_execute
+                0x080011f0      0x300 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libgcc.a(pr-support.o)
+                0x080011f0                __gnu_unwind_execute
+ .text.abort    0x080014f0       0x10 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libg.a(libc_a-abort.o)
+                0x080014f0                abort
+ .text.raise    0x08001500       0x58 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libg.a(libc_a-signal.o)
+                0x08001500                raise
+ .text._kill_r  0x08001558       0x2c D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libg.a(libc_a-signalr.o)
+                0x08001558                _kill_r
+ .text._getpid_r
+                0x08001584        0x4 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libg.a(libc_a-signalr.o)
+                0x08001584                _getpid_r
+ .text.__libc_init_array
+                0x08001588       0x50 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libg.a(libc_a-init.o)
+                0x08001588                __libc_init_array
+ .text          0x080015d8      0x134 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libg.a(libc_a-memcpy.o)
+                0x080015d8                memcpy
+ .text._getpid  0x0800170c       0x10 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libnosys.a(getpid.o)
+                0x0800170c                _getpid
+ .text._kill    0x0800171c       0x10 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libnosys.a(kill.o)
+                0x0800171c                _kill
+ .text._exit    0x0800172c        0x4 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libnosys.a(_exit.o)
+                0x0800172c                _exit
+ *(.rodata*)
+ *(.init)
+ .init          0x08001730        0x2 CMakeFiles/SuperCapControl.dir/boards/stm32g4xx/startup_stm32g474cbtx.s.obj
+                0x08001730                _init
+ *(.fini)
+                0x08001734                        . = ALIGN (0x4)
+ *fill*         0x08001732        0x2 
+
+.glue_7         0x08001734        0x0
+ .glue_7        0x08001734        0x0 linker stubs
+
+.glue_7t        0x08001734        0x0
+ .glue_7t       0x08001734        0x0 linker stubs
+
+.vfp11_veneer   0x08001734        0x0
+ .vfp11_veneer  0x08001734        0x0 linker stubs
+
+.v4_bx          0x08001734        0x0
+ .v4_bx         0x08001734        0x0 linker stubs
+
+.iplt           0x08001734        0x0
+ .iplt          0x08001734        0x0 CMakeFiles/SuperCapControl.dir/boards/boards.cpp.obj
+
+.ARM.extab      0x08001734        0xc
+ *(.ARM.extab*)
+ .ARM.extab.text.__gnu_Unwind_Resume_or_Rethrow
+                0x08001734        0xc D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libgcc.a(unwind-arm.o)
+
+.ARM.exidx      0x08001740       0xa0
+                0x08001740                        __exidx_start = .
+ *(.ARM.exidx*)
+ .ARM.exidx.text._Z17ADC_Configurationv
+                0x08001740        0x8 CMakeFiles/SuperCapControl.dir/boards/boards.cpp.obj
+ .ARM.exidx.text._Z17CAN_Configurationv
+                0x08001748        0x0 CMakeFiles/SuperCapControl.dir/boards/boards.cpp.obj
+                                  0x8 (size before relaxing)
+ .ARM.exidx.text._Z18GPIO_Configurationv
+                0x08001748        0x0 CMakeFiles/SuperCapControl.dir/boards/boards.cpp.obj
+                                  0x8 (size before relaxing)
+ .ARM.exidx.text._Z17RCC_Configurationv
+                0x08001748        0x0 CMakeFiles/SuperCapControl.dir/boards/boards.cpp.obj
+                                  0x8 (size before relaxing)
+ .ARM.exidx.text._Z17TIM_Configurationv
+                0x08001748        0x0 CMakeFiles/SuperCapControl.dir/boards/boards.cpp.obj
+                                  0x8 (size before relaxing)
+ .ARM.exidx.text._Z18UART_Configurationv
+                0x08001748        0x0 CMakeFiles/SuperCapControl.dir/boards/boards.cpp.obj
+                                  0x8 (size before relaxing)
+ .ARM.exidx.text._Z20System_Configurationv
+                0x08001748        0x0 CMakeFiles/SuperCapControl.dir/boards/boards.cpp.obj
+                                  0x8 (size before relaxing)
+ .ARM.exidx.text.main
+                0x08001748        0x8 CMakeFiles/SuperCapControl.dir/Application/main.cpp.obj
+ .ARM.exidx.text.selfrel_offset31
+                0x08001750        0x8 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libgcc.a(unwind-arm.o)
+ .ARM.exidx.text.search_EIT_table
+                0x08001758        0x0 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libgcc.a(unwind-arm.o)
+                                  0x8 (size before relaxing)
+ .ARM.exidx.text.__gnu_unwind_get_pr_addr
+                0x08001758        0x0 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libgcc.a(unwind-arm.o)
+                                  0x8 (size before relaxing)
+ .ARM.exidx.text.get_eit_entry
+                0x08001758        0x8 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libgcc.a(unwind-arm.o)
+ .ARM.exidx.text.restore_non_core_regs
+                0x08001760        0x8 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libgcc.a(unwind-arm.o)
+ .ARM.exidx.text._Unwind_decode_typeinfo_ptr.constprop.0
+                0x08001768        0x8 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libgcc.a(unwind-arm.o)
+ .ARM.exidx.text._Unwind_DebugHook
+                0x08001770        0x0 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libgcc.a(unwind-arm.o)
+                                  0x8 (size before relaxing)
+ .ARM.exidx.text.unwind_phase2
+                0x08001770        0x8 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libgcc.a(unwind-arm.o)
+ .ARM.exidx.text.unwind_phase2_forced
+                0x08001778        0x8 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libgcc.a(unwind-arm.o)
+ .ARM.exidx.text.__gnu_Unwind_RaiseException
+                0x08001780        0x8 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libgcc.a(unwind-arm.o)
+ .ARM.exidx.text.__gnu_Unwind_ForcedUnwind
+                0x08001788        0x8 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libgcc.a(unwind-arm.o)
+ .ARM.exidx.text.__gnu_Unwind_Resume
+                0x08001790        0x8 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libgcc.a(unwind-arm.o)
+ .ARM.exidx.text.__gnu_Unwind_Resume_or_Rethrow
+                0x08001798        0x8 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libgcc.a(unwind-arm.o)
+ .ARM.exidx.text._Unwind_VRS_Get
+                0x080017a0        0x8 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libgcc.a(unwind-arm.o)
+ .ARM.exidx.text._Unwind_GetGR
+                0x080017a8        0x0 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libgcc.a(unwind-arm.o)
+                                  0x8 (size before relaxing)
+ .ARM.exidx.text._Unwind_VRS_Set
+                0x080017a8        0x0 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libgcc.a(unwind-arm.o)
+                                  0x8 (size before relaxing)
+ .ARM.exidx.text._Unwind_SetGR
+                0x080017a8        0x0 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libgcc.a(unwind-arm.o)
+                                  0x8 (size before relaxing)
+ .ARM.exidx.text.__gnu_Unwind_Backtrace
+                0x080017a8        0x8 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libgcc.a(unwind-arm.o)
+ .ARM.exidx.text.__gnu_unwind_pr_common
+                0x080017b0        0x8 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libgcc.a(unwind-arm.o)
+ .ARM.exidx.text.__aeabi_unwind_cpp_pr0
+                0x080017b8        0x8 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libgcc.a(unwind-arm.o)
+ .ARM.exidx.text.__aeabi_unwind_cpp_pr1
+                0x080017c0        0x0 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libgcc.a(unwind-arm.o)
+                                  0x8 (size before relaxing)
+ .ARM.exidx.text.__aeabi_unwind_cpp_pr2
+                0x080017c0        0x0 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libgcc.a(unwind-arm.o)
+                                  0x8 (size before relaxing)
+ .ARM.exidx.text._Unwind_VRS_Pop
+                0x080017c0       0x10 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libgcc.a(unwind-arm.o)
+                                  0x8 (size before relaxing)
+ .ARM.exidx.text.next_unwind_byte
+                0x080017d0        0x0 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libgcc.a(pr-support.o)
+                                  0x8 (size before relaxing)
+ .ARM.exidx.text.__gnu_unwind_execute
+                0x080017d0       0x10 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libgcc.a(pr-support.o)
+                                  0x8 (size before relaxing)
+ .ARM.exidx     0x080017e0        0x0 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libg.a(libc_a-memcpy.o)
+                                  0x8 (size before relaxing)
+                0x080017e0                        __exidx_end = .
+
+.rel.dyn        0x080017e0        0x0
+ .rel.iplt      0x080017e0        0x0 CMakeFiles/SuperCapControl.dir/boards/boards.cpp.obj
+
+.preinit_array  0x080017e0        0x0
+                0x080017e0                        PROVIDE (__preinit_array_start = .)
+ *(.preinit_array*)
+                0x080017e0                        PROVIDE (__preinit_array_end = .)
+
+.init_array     0x080017e0        0x0
+                0x080017e0                        PROVIDE (__init_array_start = .)
+ *(SORT_BY_NAME(.init_array.*))
+ *(.init_array*)
+                0x080017e0                        PROVIDE (__init_array_end = .)
+
+.fini_array     0x080017e0        0x0
+                [!provide]                        PROVIDE (__fini_array_start = .)
+ *(SORT_BY_NAME(.fini_array.*))
+ *(.fini_array*)
+                [!provide]                        PROVIDE (__fini_array_end = .)
+                0x080017e0                        _sidata = LOADADDR (.data)
+
+.data           0x20000000      0x148 load address 0x080017e0
+                0x20000000                        . = ALIGN (0x4)
+                0x20000000                        _sdata = .
+ *(.data*)
+ .data.SystemCoreClock
+                0x20000000        0x4 CMakeFiles/SuperCapControl.dir/boards/stm32g4xx/system_stm32g4xx.c.obj
+                0x20000000                SystemCoreClock
+ .data._impure_ptr
+                0x20000004        0x4 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libg.a(libc_a-impure.o)
+                0x20000004                _impure_ptr
+ .data._impure_data
+                0x20000008      0x140 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libg.a(libc_a-impure.o)
+                0x20000008                _impure_data
+ *(.RamFunc*)
+                0x20000148                        . = ALIGN (0x4)
+                0x20000148                        _edata = .
+
+.igot.plt       0x20000148        0x0 load address 0x08001928
+ .igot.plt      0x20000148        0x0 CMakeFiles/SuperCapControl.dir/boards/boards.cpp.obj
+
+.bss            0x20000148      0x13c load address 0x08001928
+                0x20000148                        . = ALIGN (0x4)
+                0x20000148                        _sbss = .
+ *(.bss*)
+ .bss.__sf      0x20000148      0x138 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libg.a(libc_a-findfp.o)
+                0x20000148                __sf
+ .bss.errno     0x20000280        0x4 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libg.a(libc_a-reent.o)
+                0x20000280                errno
+ *(COMMON)
+                0x20000284                        . = ALIGN (0x4)
+                0x20000284                        _ebss = .
+
+.heap_stack     0x20000284     0x1804 load address 0x08001928
+                0x20000288                        . = ALIGN (0x8)
+ *fill*         0x20000284        0x4 
+                0x20000288                        end = .
+                0x20000288                        _end = .
+                0x20000a88                        . = (. + 0x800)
+ *fill*         0x20000288      0x800 
+                0x20001a88                        . = (. + 0x1000)
+ *fill*         0x20000a88     0x1000 
+                0x20001a88                        . = ALIGN (0x8)
+                0x00000001                        ASSERT ((_estack >= (ADDR (.heap_stack) + SIZEOF (.heap_stack))), RAM overflow)
+
+.ARM.attributes
+                0x00000000       0x32
+ *(.ARM.attributes)
+ .ARM.attributes
+                0x00000000       0x34 CMakeFiles/SuperCapControl.dir/boards/boards.cpp.obj
+ .ARM.attributes
+                0x00000034       0x21 CMakeFiles/SuperCapControl.dir/boards/stm32g4xx/startup_stm32g474cbtx.s.obj
+ .ARM.attributes
+                0x00000055       0x34 CMakeFiles/SuperCapControl.dir/boards/stm32g4xx/system_stm32g4xx.c.obj
+ .ARM.attributes
+                0x00000089       0x34 CMakeFiles/SuperCapControl.dir/Application/main.cpp.obj
+ .ARM.attributes
+                0x000000bd       0x34 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libgcc.a(unwind-arm.o)
+ .ARM.attributes
+                0x000000f1       0x22 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libgcc.a(libunwind.o)
+ .ARM.attributes
+                0x00000113       0x34 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libgcc.a(pr-support.o)
+ .ARM.attributes
+                0x00000147       0x34 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libg.a(libc_a-abort.o)
+ .ARM.attributes
+                0x0000017b       0x34 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libg.a(libc_a-signal.o)
+ .ARM.attributes
+                0x000001af       0x34 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libg.a(libc_a-impure.o)
+ .ARM.attributes
+                0x000001e3       0x34 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libg.a(libc_a-signalr.o)
+ .ARM.attributes
+                0x00000217       0x34 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libg.a(libc_a-init.o)
+ .ARM.attributes
+                0x0000024b       0x20 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libg.a(libc_a-memcpy.o)
+ .ARM.attributes
+                0x0000026b       0x34 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libg.a(libc_a-findfp.o)
+ .ARM.attributes
+                0x0000029f       0x34 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libg.a(libc_a-reent.o)
+ .ARM.attributes
+                0x000002d3       0x34 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libnosys.a(getpid.o)
+ .ARM.attributes
+                0x00000307       0x34 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libnosys.a(kill.o)
+ .ARM.attributes
+                0x0000033b       0x34 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libnosys.a(_exit.o)
+OUTPUT(SuperCapControl.elf elf32-littlearm)
+LOAD linker stubs
+
+.debug_info     0x00000000     0x1333
+ .debug_info    0x00000000      0x9f1 CMakeFiles/SuperCapControl.dir/boards/boards.cpp.obj
+ .debug_info    0x000009f1       0x3b CMakeFiles/SuperCapControl.dir/boards/stm32g4xx/startup_stm32g474cbtx.s.obj
+ .debug_info    0x00000a2c      0x582 CMakeFiles/SuperCapControl.dir/boards/stm32g4xx/system_stm32g4xx.c.obj
+ .debug_info    0x00000fae      0x385 CMakeFiles/SuperCapControl.dir/Application/main.cpp.obj
+
+.debug_abbrev   0x00000000      0x34c
+ .debug_abbrev  0x00000000      0x181 CMakeFiles/SuperCapControl.dir/boards/boards.cpp.obj
+ .debug_abbrev  0x00000181       0x24 CMakeFiles/SuperCapControl.dir/boards/stm32g4xx/startup_stm32g474cbtx.s.obj
+ .debug_abbrev  0x000001a5      0x124 CMakeFiles/SuperCapControl.dir/boards/stm32g4xx/system_stm32g4xx.c.obj
+ .debug_abbrev  0x000002c9       0x83 CMakeFiles/SuperCapControl.dir/Application/main.cpp.obj
+
+.debug_aranges  0x00000000       0xc8
+ .debug_aranges
+                0x00000000       0x50 CMakeFiles/SuperCapControl.dir/boards/boards.cpp.obj
+ .debug_aranges
+                0x00000050       0x30 CMakeFiles/SuperCapControl.dir/boards/stm32g4xx/startup_stm32g474cbtx.s.obj
+ .debug_aranges
+                0x00000080       0x28 CMakeFiles/SuperCapControl.dir/boards/stm32g4xx/system_stm32g4xx.c.obj
+ .debug_aranges
+                0x000000a8       0x20 CMakeFiles/SuperCapControl.dir/Application/main.cpp.obj
+
+.debug_rnglists
+                0x00000000       0x84
+ .debug_rnglists
+                0x00000000       0x38 CMakeFiles/SuperCapControl.dir/boards/boards.cpp.obj
+ .debug_rnglists
+                0x00000038       0x1f CMakeFiles/SuperCapControl.dir/boards/stm32g4xx/startup_stm32g474cbtx.s.obj
+ .debug_rnglists
+                0x00000057       0x1a CMakeFiles/SuperCapControl.dir/boards/stm32g4xx/system_stm32g4xx.c.obj
+ .debug_rnglists
+                0x00000071       0x13 CMakeFiles/SuperCapControl.dir/Application/main.cpp.obj
+
+.debug_line     0x00000000      0x7d0
+ .debug_line    0x00000000      0x3b1 CMakeFiles/SuperCapControl.dir/boards/boards.cpp.obj
+ .debug_line    0x000003b1       0x8b CMakeFiles/SuperCapControl.dir/boards/stm32g4xx/startup_stm32g474cbtx.s.obj
+ .debug_line    0x0000043c      0x192 CMakeFiles/SuperCapControl.dir/boards/stm32g4xx/system_stm32g4xx.c.obj
+ .debug_line    0x000005ce      0x202 CMakeFiles/SuperCapControl.dir/Application/main.cpp.obj
+
+.debug_str      0x00000000      0x88c
+ .debug_str     0x00000000      0x88c CMakeFiles/SuperCapControl.dir/boards/boards.cpp.obj
+                                0x7d8 (size before relaxing)
+ .debug_str     0x0000088c       0x9f CMakeFiles/SuperCapControl.dir/boards/stm32g4xx/startup_stm32g474cbtx.s.obj
+ .debug_str     0x0000088c      0x3bd CMakeFiles/SuperCapControl.dir/boards/stm32g4xx/system_stm32g4xx.c.obj
+ .debug_str     0x0000088c      0x401 CMakeFiles/SuperCapControl.dir/Application/main.cpp.obj
+
+.comment        0x00000000       0x45
+ .comment       0x00000000       0x45 CMakeFiles/SuperCapControl.dir/boards/boards.cpp.obj
+                                 0x46 (size before relaxing)
+ .comment       0x00000045       0x46 CMakeFiles/SuperCapControl.dir/boards/stm32g4xx/system_stm32g4xx.c.obj
+ .comment       0x00000045       0x46 CMakeFiles/SuperCapControl.dir/Application/main.cpp.obj
+
+.debug_frame    0x00000000      0x90c
+ .debug_frame   0x00000000      0x10c CMakeFiles/SuperCapControl.dir/boards/boards.cpp.obj
+ .debug_frame   0x0000010c       0x58 CMakeFiles/SuperCapControl.dir/boards/stm32g4xx/system_stm32g4xx.c.obj
+ .debug_frame   0x00000164       0x2c CMakeFiles/SuperCapControl.dir/Application/main.cpp.obj
+ .debug_frame   0x00000190      0x2cc D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libgcc.a(unwind-arm.o)
+ .debug_frame   0x0000045c      0x104 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libgcc.a(pr-support.o)
+ .debug_frame   0x00000560       0x28 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libg.a(libc_a-abort.o)
+ .debug_frame   0x00000588      0x11c D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libg.a(libc_a-signal.o)
+ .debug_frame   0x000006a4       0x3c D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libg.a(libc_a-signalr.o)
+ .debug_frame   0x000006e0       0x2c D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libg.a(libc_a-init.o)
+ .debug_frame   0x0000070c       0x28 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libg.a(libc_a-memcpy.o)
+ .debug_frame   0x00000734      0x13c D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libg.a(libc_a-findfp.o)
+ .debug_frame   0x00000870       0x3c D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libg.a(libc_a-reent.o)
+ .debug_frame   0x000008ac       0x20 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libnosys.a(getpid.o)
+ .debug_frame   0x000008cc       0x20 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libnosys.a(kill.o)
+ .debug_frame   0x000008ec       0x20 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libnosys.a(_exit.o)
+
+.debug_line_str
+                0x00000000      0x235
+ .debug_line_str
+                0x00000000      0x235 CMakeFiles/SuperCapControl.dir/boards/stm32g4xx/startup_stm32g474cbtx.s.obj
+                                 0x7d (size before relaxing)
+ .debug_line_str
+                0x00000235       0xd1 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libgcc.a(libunwind.o)
+ .debug_line_str
+                0x00000235       0xe7 D:/MCU/flash/GCC/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7e-m+fp/hard\libg.a(libc_a-memcpy.o)

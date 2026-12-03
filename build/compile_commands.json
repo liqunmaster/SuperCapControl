@@ -1,0 +1,86 @@
+[
+{
+  "directory": "C:/Users/LiQun/Desktop/SuperCapControl/build",
+  "command": "D:\\MCU\\flash\\GCC\\bin\\arm-none-eabi-g++.exe -DSTM32G474xx -IC:/Users/LiQun/Desktop/SuperCapControl/boards -IC:/Users/LiQun/Desktop/SuperCapControl/boards/stm32g4xx -IC:/Users/LiQun/Desktop/SuperCapControl/Driver -IC:/Users/LiQun/Desktop/SuperCapControl/Math -g -std=c++14 -mcpu=cortex-m4 -mthumb -mfpu=fpv4-sp-d16 -mfloat-abi=hard -ffunction-sections -fdata-sections -o CMakeFiles\\SuperCapControl.dir\\boards\\boards.cpp.obj -c C:\\Users\\LiQun\\Desktop\\SuperCapControl\\boards\\boards.cpp",
+  "file": "C:/Users/LiQun/Desktop/SuperCapControl/boards/boards.cpp",
+  "output": "C:/Users/LiQun/Desktop/SuperCapControl/build/CMakeFiles/SuperCapControl.dir/boards/boards.cpp.obj"
+},
+{
+  "directory": "C:/Users/LiQun/Desktop/SuperCapControl/build",
+  "command": "D:\\MCU\\flash\\GCC\\bin\\arm-none-eabi-gcc.exe -DSTM32G474xx -IC:/Users/LiQun/Desktop/SuperCapControl/boards -IC:/Users/LiQun/Desktop/SuperCapControl/boards/stm32g4xx -IC:/Users/LiQun/Desktop/SuperCapControl/Driver -IC:/Users/LiQun/Desktop/SuperCapControl/Math -g -mcpu=cortex-m4 -mthumb -mfpu=fpv4-sp-d16 -mfloat-abi=hard -ffunction-sections -fdata-sections -o CMakeFiles\\SuperCapControl.dir\\boards\\stm32g4xx\\startup_stm32g474cbtx.s.obj -c C:\\Users\\LiQun\\Desktop\\SuperCapControl\\boards\\stm32g4xx\\startup_stm32g474cbtx.s",
+  "file": "C:/Users/LiQun/Desktop/SuperCapControl/boards/stm32g4xx/startup_stm32g474cbtx.s",
+  "output": "C:/Users/LiQun/Desktop/SuperCapControl/build/CMakeFiles/SuperCapControl.dir/boards/stm32g4xx/startup_stm32g474cbtx.s.obj"
+},
+{
+  "directory": "C:/Users/LiQun/Desktop/SuperCapControl/build",
+  "command": "D:\\MCU\\flash\\GCC\\bin\\arm-none-eabi-gcc.exe -DSTM32G474xx -IC:/Users/LiQun/Desktop/SuperCapControl/boards -IC:/Users/LiQun/Desktop/SuperCapControl/boards/stm32g4xx -IC:/Users/LiQun/Desktop/SuperCapControl/Driver -IC:/Users/LiQun/Desktop/SuperCapControl/Math -g -mcpu=cortex-m4 -mthumb -mfpu=fpv4-sp-d16 -mfloat-abi=hard -ffunction-sections -fdata-sections -o CMakeFiles\\SuperCapControl.dir\\boards\\stm32g4xx\\system_stm32g4xx.c.obj -c C:\\Users\\LiQun\\Desktop\\SuperCapControl\\boards\\stm32g4xx\\system_stm32g4xx.c",
+  "file": "C:/Users/LiQun/Desktop/SuperCapControl/boards/stm32g4xx/system_stm32g4xx.c",
+  "output": "C:/Users/LiQun/Desktop/SuperCapControl/build/CMakeFiles/SuperCapControl.dir/boards/stm32g4xx/system_stm32g4xx.c.obj"
+},
+{
+  "directory": "C:/Users/LiQun/Desktop/SuperCapControl/build",
+  "command": "D:\\MCU\\flash\\GCC\\bin\\arm-none-eabi-g++.exe -DSTM32G474xx -IC:/Users/LiQun/Desktop/SuperCapControl/boards -IC:/Users/LiQun/Desktop/SuperCapControl/boards/stm32g4xx -IC:/Users/LiQun/Desktop/SuperCapControl/Driver -IC:/Users/LiQun/Desktop/SuperCapControl/Math -g -std=c++14 -mcpu=cortex-m4 -mthumb -mfpu=fpv4-sp-d16 -mfloat-abi=hard -ffunction-sections -fdata-sections -o CMakeFiles\\SuperCapControl.dir\\Driver\\dvc_adc.cpp.obj -c C:\\Users\\LiQun\\Desktop\\SuperCapControl\\Driver\\dvc_adc.cpp",
+  "file": "C:/Users/LiQun/Desktop/SuperCapControl/Driver/dvc_adc.cpp",
+  "output": "C:/Users/LiQun/Desktop/SuperCapControl/build/CMakeFiles/SuperCapControl.dir/Driver/dvc_adc.cpp.obj"
+},
+{
+  "directory": "C:/Users/LiQun/Desktop/SuperCapControl/build",
+  "command": "D:\\MCU\\flash\\GCC\\bin\\arm-none-eabi-g++.exe -DSTM32G474xx -IC:/Users/LiQun/Desktop/SuperCapControl/boards -IC:/Users/LiQun/Desktop/SuperCapControl/boards/stm32g4xx -IC:/Users/LiQun/Desktop/SuperCapControl/Driver -IC:/Users/LiQun/Desktop/SuperCapControl/Math -g -std=c++14 -mcpu=cortex-m4 -mthumb -mfpu=fpv4-sp-d16 -mfloat-abi=hard -ffunction-sections -fdata-sections -o CMakeFiles\\SuperCapControl.dir\\Driver\\dvc_can.cpp.obj -c C:\\Users\\LiQun\\Desktop\\SuperCapControl\\Driver\\dvc_can.cpp",
+  "file": "C:/Users/LiQun/Desktop/SuperCapControl/Driver/dvc_can.cpp",
+  "output": "C:/Users/LiQun/Desktop/SuperCapControl/build/CMakeFiles/SuperCapControl.dir/Driver/dvc_can.cpp.obj"
+},
+{
+  "directory": "C:/Users/LiQun/Desktop/SuperCapControl/build",
+  "command": "D:\\MCU\\flash\\GCC\\bin\\arm-none-eabi-g++.exe -DSTM32G474xx -IC:/Users/LiQun/Desktop/SuperCapControl/boards -IC:/Users/LiQun/Desktop/SuperCapControl/boards/stm32g4xx -IC:/Users/LiQun/Desktop/SuperCapControl/Driver -IC:/Users/LiQun/Desktop/SuperCapControl/Math -g -std=c++14 -mcpu=cortex-m4 -mthumb -mfpu=fpv4-sp-d16 -mfloat-abi=hard -ffunction-sections -fdata-sections -o CMakeFiles\\SuperCapControl.dir\\Driver\\dvc_gpio.cpp.obj -c C:\\Users\\LiQun\\Desktop\\SuperCapControl\\Driver\\dvc_gpio.cpp",
+  "file": "C:/Users/LiQun/Desktop/SuperCapControl/Driver/dvc_gpio.cpp",
+  "output": "C:/Users/LiQun/Desktop/SuperCapControl/build/CMakeFiles/SuperCapControl.dir/Driver/dvc_gpio.cpp.obj"
+},
+{
+  "directory": "C:/Users/LiQun/Desktop/SuperCapControl/build",
+  "command": "D:\\MCU\\flash\\GCC\\bin\\arm-none-eabi-g++.exe -DSTM32G474xx -IC:/Users/LiQun/Desktop/SuperCapControl/boards -IC:/Users/LiQun/Desktop/SuperCapControl/boards/stm32g4xx -IC:/Users/LiQun/Desktop/SuperCapControl/Driver -IC:/Users/LiQun/Desktop/SuperCapControl/Math -g -std=c++14 -mcpu=cortex-m4 -mthumb -mfpu=fpv4-sp-d16 -mfloat-abi=hard -ffunction-sections -fdata-sections -o CMakeFiles\\SuperCapControl.dir\\Driver\\dvc_pwm.cpp.obj -c C:\\Users\\LiQun\\Desktop\\SuperCapControl\\Driver\\dvc_pwm.cpp",
+  "file": "C:/Users/LiQun/Desktop/SuperCapControl/Driver/dvc_pwm.cpp",
+  "output": "C:/Users/LiQun/Desktop/SuperCapControl/build/CMakeFiles/SuperCapControl.dir/Driver/dvc_pwm.cpp.obj"
+},
+{
+  "directory": "C:/Users/LiQun/Desktop/SuperCapControl/build",
+  "command": "D:\\MCU\\flash\\GCC\\bin\\arm-none-eabi-g++.exe -DSTM32G474xx -IC:/Users/LiQun/Desktop/SuperCapControl/boards -IC:/Users/LiQun/Desktop/SuperCapControl/boards/stm32g4xx -IC:/Users/LiQun/Desktop/SuperCapControl/Driver -IC:/Users/LiQun/Desktop/SuperCapControl/Math -g -std=c++14 -mcpu=cortex-m4 -mthumb -mfpu=fpv4-sp-d16 -mfloat-abi=hard -ffunction-sections -fdata-sections -o CMakeFiles\\SuperCapControl.dir\\Driver\\dvc_uart.cpp.obj -c C:\\Users\\LiQun\\Desktop\\SuperCapControl\\Driver\\dvc_uart.cpp",
+  "file": "C:/Users/LiQun/Desktop/SuperCapControl/Driver/dvc_uart.cpp",
+  "output": "C:/Users/LiQun/Desktop/SuperCapControl/build/CMakeFiles/SuperCapControl.dir/Driver/dvc_uart.cpp.obj"
+},
+{
+  "directory": "C:/Users/LiQun/Desktop/SuperCapControl/build",
+  "command": "D:\\MCU\\flash\\GCC\\bin\\arm-none-eabi-g++.exe -DSTM32G474xx -IC:/Users/LiQun/Desktop/SuperCapControl/boards -IC:/Users/LiQun/Desktop/SuperCapControl/boards/stm32g4xx -IC:/Users/LiQun/Desktop/SuperCapControl/Driver -IC:/Users/LiQun/Desktop/SuperCapControl/Math -g -std=c++14 -mcpu=cortex-m4 -mthumb -mfpu=fpv4-sp-d16 -mfloat-abi=hard -ffunction-sections -fdata-sections -o CMakeFiles\\SuperCapControl.dir\\Math\\algo_pid.cpp.obj -c C:\\Users\\LiQun\\Desktop\\SuperCapControl\\Math\\algo_pid.cpp",
+  "file": "C:/Users/LiQun/Desktop/SuperCapControl/Math/algo_pid.cpp",
+  "output": "C:/Users/LiQun/Desktop/SuperCapControl/build/CMakeFiles/SuperCapControl.dir/Math/algo_pid.cpp.obj"
+},
+{
+  "directory": "C:/Users/LiQun/Desktop/SuperCapControl/build",
+  "command": "D:\\MCU\\flash\\GCC\\bin\\arm-none-eabi-g++.exe -DSTM32G474xx -IC:/Users/LiQun/Desktop/SuperCapControl/boards -IC:/Users/LiQun/Desktop/SuperCapControl/boards/stm32g4xx -IC:/Users/LiQun/Desktop/SuperCapControl/Driver -IC:/Users/LiQun/Desktop/SuperCapControl/Math -g -std=c++14 -mcpu=cortex-m4 -mthumb -mfpu=fpv4-sp-d16 -mfloat-abi=hard -ffunction-sections -fdata-sections -o CMakeFiles\\SuperCapControl.dir\\Application\\main.cpp.obj -c C:\\Users\\LiQun\\Desktop\\SuperCapControl\\Application\\main.cpp",
+  "file": "C:/Users/LiQun/Desktop/SuperCapControl/Application/main.cpp",
+  "output": "C:/Users/LiQun/Desktop/SuperCapControl/build/CMakeFiles/SuperCapControl.dir/Application/main.cpp.obj"
+},
+{
+  "directory": "C:/Users/LiQun/Desktop/SuperCapControl/build",
+  "command": "D:\\MCU\\flash\\GCC\\bin\\arm-none-eabi-g++.exe -DSTM32G474xx -IC:/Users/LiQun/Desktop/SuperCapControl/boards -IC:/Users/LiQun/Desktop/SuperCapControl/boards/stm32g4xx -IC:/Users/LiQun/Desktop/SuperCapControl/Driver -IC:/Users/LiQun/Desktop/SuperCapControl/Math -g -std=c++14 -mcpu=cortex-m4 -mthumb -mfpu=fpv4-sp-d16 -mfloat-abi=hard -ffunction-sections -fdata-sections -o CMakeFiles\\SuperCapControl.dir\\Application\\communication.cpp.obj -c C:\\Users\\LiQun\\Desktop\\SuperCapControl\\Application\\communication.cpp",
+  "file": "C:/Users/LiQun/Desktop/SuperCapControl/Application/communication.cpp",
+  "output": "C:/Users/LiQun/Desktop/SuperCapControl/build/CMakeFiles/SuperCapControl.dir/Application/communication.cpp.obj"
+},
+{
+  "directory": "C:/Users/LiQun/Desktop/SuperCapControl/build",
+  "command": "D:\\MCU\\flash\\GCC\\bin\\arm-none-eabi-g++.exe -DSTM32G474xx -IC:/Users/LiQun/Desktop/SuperCapControl/boards -IC:/Users/LiQun/Desktop/SuperCapControl/boards/stm32g4xx -IC:/Users/LiQun/Desktop/SuperCapControl/Driver -IC:/Users/LiQun/Desktop/SuperCapControl/Math -g -std=c++14 -mcpu=cortex-m4 -mthumb -mfpu=fpv4-sp-d16 -mfloat-abi=hard -ffunction-sections -fdata-sections -o CMakeFiles\\SuperCapControl.dir\\Application\\current.cpp.obj -c C:\\Users\\LiQun\\Desktop\\SuperCapControl\\Application\\current.cpp",
+  "file": "C:/Users/LiQun/Desktop/SuperCapControl/Application/current.cpp",
+  "output": "C:/Users/LiQun/Desktop/SuperCapControl/build/CMakeFiles/SuperCapControl.dir/Application/current.cpp.obj"
+},
+{
+  "directory": "C:/Users/LiQun/Desktop/SuperCapControl/build",
+  "command": "D:\\MCU\\flash\\GCC\\bin\\arm-none-eabi-g++.exe -DSTM32G474xx -IC:/Users/LiQun/Desktop/SuperCapControl/boards -IC:/Users/LiQun/Desktop/SuperCapControl/boards/stm32g4xx -IC:/Users/LiQun/Desktop/SuperCapControl/Driver -IC:/Users/LiQun/Desktop/SuperCapControl/Math -g -std=c++14 -mcpu=cortex-m4 -mthumb -mfpu=fpv4-sp-d16 -mfloat-abi=hard -ffunction-sections -fdata-sections -o CMakeFiles\\SuperCapControl.dir\\Application\\power.cpp.obj -c C:\\Users\\LiQun\\Desktop\\SuperCapControl\\Application\\power.cpp",
+  "file": "C:/Users/LiQun/Desktop/SuperCapControl/Application/power.cpp",
+  "output": "C:/Users/LiQun/Desktop/SuperCapControl/build/CMakeFiles/SuperCapControl.dir/Application/power.cpp.obj"
+},
+{
+  "directory": "C:/Users/LiQun/Desktop/SuperCapControl/build",
+  "command": "D:\\MCU\\flash\\GCC\\bin\\arm-none-eabi-g++.exe -DSTM32G474xx -IC:/Users/LiQun/Desktop/SuperCapControl/boards -IC:/Users/LiQun/Desktop/SuperCapControl/boards/stm32g4xx -IC:/Users/LiQun/Desktop/SuperCapControl/Driver -IC:/Users/LiQun/Desktop/SuperCapControl/Math -g -std=c++14 -mcpu=cortex-m4 -mthumb -mfpu=fpv4-sp-d16 -mfloat-abi=hard -ffunction-sections -fdata-sections -o CMakeFiles\\SuperCapControl.dir\\Application\\voltage.cpp.obj -c C:\\Users\\LiQun\\Desktop\\SuperCapControl\\Application\\voltage.cpp",
+  "file": "C:/Users/LiQun/Desktop/SuperCapControl/Application/voltage.cpp",
+  "output": "C:/Users/LiQun/Desktop/SuperCapControl/build/CMakeFiles/SuperCapControl.dir/Application/voltage.cpp.obj"
+}
+]

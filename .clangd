@@ -1,5 +1,2 @@
 CompileFlags:
-  CompilationDatabase: build
-  Remove: [-fno-threadsafe-statics]
-Diagnostics:
-  UnusedIncludes: Strict
+        CompilationDatabase: build

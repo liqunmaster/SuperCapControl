@@ -1,12 +1,17 @@
 {
-    "cmake.sourceDirectory": "${workspaceFolder}",
-    "cmake.useCMakePresets": "always",
-    "C_Cpp.intelliSenseEngine": "disabled",
-    "clangd.arguments": ["--background-index", "--clang-tidy", "--query-driver=D:/MCU/flash/GCC/bin/arm-none-eabi-*.exe"],
-    "editor.tabSize": 8,
-    "editor.detectIndentation": false,
-    "editor.insertSpaces": true,
-    "[cpp]": { "editor.defaultFormatter": "llvm-vs-code-extensions.vscode-clangd" },
-    "[c]": { "editor.defaultFormatter": "llvm-vs-code-extensions.vscode-clangd" },
-    "files.associations": { "*.h": "c", "*.hpp": "cpp" }
+        "cmake.generator": "Ninja",
+        "cmake.buildDirectory": "${workspaceFolder}/build",
+        "cmake.configureSettings": {
+                "CMAKE_TOOLCHAIN_FILE": "${workspaceFolder}/cmake/arm-none-eabi.cmake"
+        },
+        "cmake.configureOnOpen": false,
+        "clangd.path": "D:/MCU/flash/clangd/bin/clangd.exe",
+        "clangd.arguments": [
+                "--query-driver=D:/MCU/flash/GCC/bin/arm-none-eabi-gcc.exe,D:/MCU/flash/GCC/bin/arm-none-eabi-g++.exe"
+        ],
+        "[c][cpp]": {
+                "editor.tabSize": 8,
+                "editor.insertSpaces": true,
+                "editor.detectIndentation": false
+        }
 }

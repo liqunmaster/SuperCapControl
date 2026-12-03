@@ -1,3 +1,6 @@
 {
-    "recommendations": ["llvm-vs-code-extensions.vscode-clangd", "ms-vscode.cmake-tools", "marus25.cortex-debug"]
+        "recommendations": [
+                "ms-vscode.cmake-tools",
+                "llvm-vs-code-extensions.vscode-clangd"
+        ]
 }
