@@ -1,4 +1,5 @@
 C:/Users/LiQun/Desktop/SuperCapControl/build/CMakeFiles/SuperCapControl.dir
+C:/Users/LiQun/Desktop/SuperCapControl/build/CMakeFiles/flash.dir
 C:/Users/LiQun/Desktop/SuperCapControl/build/CMakeFiles/edit_cache.dir
 C:/Users/LiQun/Desktop/SuperCapControl/build/CMakeFiles/rebuild_cache.dir
 C:/Users/LiQun/Desktop/SuperCapControl/build/boards/CMakeFiles/edit_cache.dir

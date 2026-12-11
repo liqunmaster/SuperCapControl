@@ -19,7 +19,7 @@ class PID {
 
                 void SetTarget(float target);
 
-                void Calculate(float feedback);
+                float Calculate(float feedback);
 
                 void Clear();
         private:
@@ -49,7 +49,7 @@ class IncrementalPID {
 
                 void SetTarget(float target);
 
-                void Calculate(float feedback);
+                float Calculate(float feedback);
 
                 void Clear();
         private:

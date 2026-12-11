@@ -8,3 +8,25 @@
  * @copyright Copyright (c) 2026
  * 
  */
+#pragma once
+
+#include "algo_pid.hpp"
+#include "dvc_pwm.hpp"
+#include "feedback.hpp"
+
+class Current {
+        public:
+                void Init(void);
+
+                void Set_Target_Current(float target_current);
+
+                float Output(Feed_Back& feedback);
+        private:
+                IncrementalPID current_loop_;
+
+                float target_current_ = 0.0f;
+
+                float compare_output_ = 0.0f;
+
+                float feed_forward_   = 0.0f;
+};

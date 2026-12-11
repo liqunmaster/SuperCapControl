@@ -247,6 +247,12 @@ CMAKE_TOOLCHAIN_FILE:FILEPATH=C:/Users/LiQun/Desktop/SuperCapControl/cmake/arm-n
 // Studio IDE projects all commands are done without /nologo.
 CMAKE_VERBOSE_MAKEFILE:BOOL=FALSE
 
+//OpenOCD executable
+OPENOCD_EXE:FILEPATH=D:/MCU/flash/OpenOCD/bin/openocd.exe
+
+//OpenOCD scripts
+OPENOCD_SCRIPTS:PATH=D:/MCU/flash/OpenOCD/openocd/scripts
+
 //Value Computed by CMake
 SuperCapControl_BINARY_DIR:STATIC=C:/Users/LiQun/Desktop/SuperCapControl/build
 

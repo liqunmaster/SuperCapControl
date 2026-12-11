@@ -8,3 +8,17 @@
  * @copyright Copyright (c) 2026
  * 
  */
+#pragma once
+
+#include "stm32g4xx.hpp"
+
+enum Led {
+        Green  = 12,
+        Blue   = 13,
+        Red    = 14,
+        Purple = 15,
+};
+
+void GPIO_Write(Led indicator, bool on);
+
+void GPIO_Blink(void);

@@ -49,7 +49,7 @@ void PID::SetTarget(float target) {
  * 
  * @param feedback 反馈值
  */
-void PID::Calculate(float feedback) {
+float PID::Calculate(float feedback) {
         feedback_ = feedback;
         error_    = target_ - feedback_;
 
@@ -61,6 +61,8 @@ void PID::Calculate(float feedback) {
                 integral_ += error_ * dt_;
         }
         perror_ = error_;
+
+        return output_;
 }
 
 /**
@@ -113,7 +115,7 @@ void IncrementalPID::SetTarget(float target) {
  * 
  * @param feedback 反馈值
  */
-void IncrementalPID::Calculate(float feedback) {
+float IncrementalPID::Calculate(float feedback) {
         feedback_ = feedback;
         error_    = target_ - feedback_;
 
@@ -126,6 +128,8 @@ void IncrementalPID::Calculate(float feedback) {
 
         output_ = constrain(output_ + delta_output_, output_min_, output_max_);
         perror_ = error_;
+
+        return output_;
 }
 
 /**
